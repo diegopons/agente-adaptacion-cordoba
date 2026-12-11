@@ -1,0 +1,672 @@
+{
+ "version": "0.2",
+ "fecha": "2026-12-10",
+ "nota": "Borrador para revisión de Diego. Las páginas solo figuran cuando se pudieron verificar.",
+ "fuentes": {
+  "PNA": {
+   "titulo": "Plan Nacional de Adaptación y Mitigación al CC (2022)",
+   "url": "https://drive.google.com/file/d/17ZCvD5RSQW41Duc7ZadXldqx7UIVxN4m/view"
+  },
+  "CAF": {
+   "titulo": "Fortalecimiento de la resiliencia de la agricultura familiar, NO de Córdoba (propuesta CAF)",
+   "url": "https://drive.google.com/file/d/1UvdUz3rJLa7YyG18WcicREIAW_r49mwP/view"
+  },
+  "TALLER": {
+   "titulo": "Impactos y adaptación - agricultura (taller, priorización de medidas)",
+   "url": "https://drive.google.com/file/d/1--s3qVnY2IHme4F-is-7bgrI3ceN5usg/view"
+  },
+  "RESIL": {
+   "titulo": "Proyecto Resilientes INTA (Argentina UC Davis - Adaptación)",
+   "url": "https://drive.google.com/file/d/1kCPJ8v3busHxLjtN29ADbwXrh789BQXj/view"
+  },
+  "SOL8": {
+   "titulo": "Solución 8: riesgos climáticos en horticultura y ganadería (INTA-CIPAV, 2021)",
+   "url": "https://drive.google.com/file/d/1OSG_gNNIZA-fxGlQv8KChpnkW78F84Po/view"
+  },
+  "PONS": {
+   "titulo": "Mitigación y adaptación de la producción agrícola, ganadera y forestal (Pons, INTA Manfredi)",
+   "url": "https://drive.google.com/file/d/1LJ9UMrjNIJAWv-tcwPRIIjUBDb28panT/view"
+  },
+  "CEPAL": {
+   "titulo": "Medidas de adaptación y mitigación frente al CC en ALC (CEPAL)",
+   "url": "https://drive.google.com/file/d/12mmvw7HxKJfGsO6ZtwWVqmAF57ZzmDPv/view"
+  },
+  "IPCC5": {
+   "titulo": "IPCC AR6 WGII, Cap. 5: Food, Fibre and Other Ecosystem Products (2022)",
+   "url": "https://ipcc.ch/report/ar6/wg2/chapter/chapter-5"
+  },
+  "IPCC12": {
+   "titulo": "IPCC AR6 WGII, Cap. 12: Central and South America (2022)",
+   "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-12/"
+  },
+  "FAOCSA": {
+   "titulo": "FAO, Climate-Smart Agriculture Sourcebook, Módulo B2 Ganadería",
+   "url": "https://www.fao.org/climate-smart-agriculture-sourcebook/production-resources/module-b2-livestock/b2-overview/en/"
+  }
+ },
+ "medidas": [
+  {
+   "id": "M01",
+   "medida": "Ajustar fecha de siembra y elección de cultivo/variedad según pronóstico estacional",
+   "amenazas": [
+    "sequia",
+    "calor",
+    "heladas"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Usar pronósticos y proyecciones para mover la fecha de siembra, elegir ciclo y cultivo y rotar con ganadería.",
+   "fuentes": [
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "cuadro Argentina, sector agropecuario, p. 41"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "medidas de adaptación en la agricultura"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Resumen ejecutivo y 5.4.4: cambio de fechas de siembra (respuesta autónoma)"
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "medida": "Variedades tolerantes a calor y sequía",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani",
+    "horticultura"
+   ],
+   "plazo": "medio",
+   "costo": "bajo",
+   "descripcion": "Adoptar variedades y ajustar paquetes tecnológicos a las condiciones futuras.",
+   "fuentes": [
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "cuadro Argentina, p. 41"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "medidas de adaptación en la agricultura"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Resumen ejecutivo y 5.4.4: mejoramiento de cultivares, factible y efectivo (confianza alta)"
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "medida": "Cultivos de cobertura y rotaciones con gramíneas",
+   "amenazas": [
+    "sequia",
+    "lluvias_intensas"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Cubierta vegetal entre cultivos para infiltración, menos erosión y más carbono; rotaciones soja-maíz-trigo frente a monocultivo.",
+   "fuentes": [
+    {
+     "fuente": "PONS",
+     "ubicacion": "manejo de cultivos"
+    },
+    {
+     "fuente": "TALLER",
+     "ubicacion": "priorización"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Tabla 5.1, 5.4.4.5: conservación de suelo y agua (confianza alta)"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: conservación de suelo y agua"
+    }
+   ]
+  },
+  {
+   "id": "M04",
+   "medida": "Siembra directa y cobertura de rastrojos",
+   "amenazas": [
+    "sequia",
+    "lluvias_intensas",
+    "calor"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Reducir o eliminar laboreo para conservar agua y suelo. En maní, ver manejo de rastrojo antes y después del arrancado.",
+   "fuentes": [
+    {
+     "fuente": "PONS",
+     "ubicacion": "laboreo"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "uso e incorporación de residuos agrícolas"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Tabla 5.1, 5.4.4.5: conservación de suelo y agua"
+    }
+   ]
+  },
+  {
+   "id": "M05",
+   "medida": "Riego complementario con evaluación de agua subterránea",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "agricultura",
+    "horticultura",
+    "ganaderia"
+   ],
+   "plazo": "medio",
+   "costo": "alto",
+   "descripcion": "Cuantificar cantidad y calidad del agua subterránea antes de regar pasturas o cultivos en sequía.",
+   "fuentes": [
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "cuadro Argentina, p. 41"
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "medida": "Riego por goteo o subterráneo",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "horticultura"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Mayor eficiencia de uso del agua en huertas y frutales.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "componente de prácticas"
+    },
+    {
+     "fuente": "RESIL",
+     "ubicacion": "medidas implementadas"
+    }
+   ]
+  },
+  {
+   "id": "M07",
+   "medida": "Cosecha y almacenamiento de agua (cisternas de placa, reservorios)",
+   "amenazas": [
+    "sequia"
+   ],
+   "actividad": [
+    "horticultura",
+    "ganaderia"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Captar lluvia de techos y escorrentía para consumo, animales y riego.",
+   "fuentes": [
+    {
+     "fuente": "RESIL",
+     "ubicacion": "medidas implementadas"
+    }
+   ]
+  },
+  {
+   "id": "M08",
+   "medida": "Bombeo solar",
+   "amenazas": [
+    "sequia"
+   ],
+   "actividad": [
+    "ganaderia",
+    "horticultura"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Bombas fotovoltaicas para aguadas y riego en campos sin red eléctrica.",
+   "fuentes": [
+    {
+     "fuente": "RESIL",
+     "ubicacion": "medidas implementadas"
+    }
+   ]
+  },
+  {
+   "id": "M09",
+   "medida": "Mulching y aumento de materia orgánica",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "horticultura"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Cobertura del suelo y compost para retener humedad y bajar la temperatura del suelo.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "componente de prácticas"
+    },
+    {
+     "fuente": "RESIL",
+     "ubicacion": "medidas implementadas"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "compostaje"
+    }
+   ]
+  },
+  {
+   "id": "M10",
+   "medida": "Malla antigranizo e invernaderos",
+   "amenazas": [
+    "granizo",
+    "heladas",
+    "calor"
+   ],
+   "actividad": [
+    "horticultura"
+   ],
+   "plazo": "corto",
+   "costo": "alto",
+   "descripcion": "Protección física de cultivos intensivos.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "componente de prácticas"
+    },
+    {
+     "fuente": "RESIL",
+     "ubicacion": "medidas implementadas"
+    }
+   ]
+  },
+  {
+   "id": "M11",
+   "medida": "Seguro agrícola contra granizo y sequía",
+   "amenazas": [
+    "granizo",
+    "sequia",
+    "heladas"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Transferir el riesgo. Revisar cobertura multirriesgo disponible en la zona.",
+   "fuentes": [
+    {
+     "fuente": "TALLER",
+     "ubicacion": "priorización"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Resumen ejecutivo, 5.14.3: acceso a servicios financieros y agrupación de riesgos (confianza media)"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: seguros indexados protegen los activos de los productores (confianza alta)"
+    }
+   ]
+  },
+  {
+   "id": "M12",
+   "medida": "Sombra y agua para el ganado (forestación de potreros, media sombra)",
+   "amenazas": [
+    "estres_termico_ganado",
+    "calor"
+   ],
+   "actividad": [
+    "ganaderia"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Reducir el estrés por calor (ITH alto) con sombra, aguadas suficientes y manejo horario.",
+   "fuentes": [
+    {
+     "fuente": "PONS",
+     "ubicacion": "agroforestación"
+    },
+    {
+     "fuente": "CAF",
+     "ubicacion": "agroforestería"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "5.5.3.4: aumento de días de estrés térmico para animales (confianza alta)"
+    },
+    {
+     "fuente": "FAOCSA",
+     "ubicacion": "Módulo B2, ganadería"
+    }
+   ]
+  },
+  {
+   "id": "M13",
+   "medida": "Sistemas silvopastoriles y cortinas forestales",
+   "amenazas": [
+    "estres_termico_ganado",
+    "calor",
+    "sequia",
+    "lluvias_intensas"
+   ],
+   "actividad": [
+    "ganaderia",
+    "agricultura"
+   ],
+   "plazo": "largo",
+   "costo": "medio",
+   "descripcion": "Árboles en potreros o franjas: sombra, menos viento y erosión, más retención de agua.",
+   "fuentes": [
+    {
+     "fuente": "PONS",
+     "ubicacion": "agroforestación"
+    },
+    {
+     "fuente": "CAF",
+     "ubicacion": "agroforestería"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "diversificación"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Tabla 5.1, 5.6.3: agroforestería y silvopastoreo (confianza media)"
+    },
+    {
+     "fuente": "FAOCSA",
+     "ubicacion": "Módulo B2, ganadería"
+    }
+   ]
+  },
+  {
+   "id": "M14",
+   "medida": "Ajuste de carga animal y reservas forrajeras",
+   "amenazas": [
+    "sequia",
+    "incendios"
+   ],
+   "actividad": [
+    "ganaderia"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Bajar la carga ante sequía, guardar reservas y manejar el pasto para reducir combustible y riesgo de incendio.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "carga ganadera y prevención de incendios"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "rebrote de pasturas, p. 41"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "5.5.4: manejo ganadero y del campo"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: manejo mejorado de pasturas y ganado"
+    }
+   ]
+  },
+  {
+   "id": "M15",
+   "medida": "Cortafuegos y quemas controladas o evitar quemas",
+   "amenazas": [
+    "incendios"
+   ],
+   "actividad": [
+    "ganaderia",
+    "agricultura"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Evitar la quema no controlada como práctica de manejo.",
+   "fuentes": [
+    {
+     "fuente": "PNA",
+     "ubicacion": "riesgo de incendios, todas las regiones"
+    }
+   ]
+  },
+  {
+   "id": "M16",
+   "medida": "Conservación de suelos en microcuencas (terrazas, canales, cultivos en contorno)",
+   "amenazas": [
+    "lluvias_intensas"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani"
+   ],
+   "plazo": "medio",
+   "costo": "medio",
+   "descripcion": "Manejar escurrimientos y erosión hídrica a escala de lote y cuenca.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "restauración de microcuencas"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "obras de conducción y retención de excedentes, p. 41"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: conservación de suelo y agua"
+    }
+   ]
+  },
+  {
+   "id": "M17",
+   "medida": "Diversificación: policultivos, cultivos intercalados, integración agrícola-ganadera",
+   "amenazas": [
+    "sequia",
+    "calor",
+    "granizo"
+   ],
+   "actividad": [
+    "agricultura",
+    "horticultura",
+    "ganaderia"
+   ],
+   "plazo": "medio",
+   "costo": "bajo",
+   "descripcion": "Repartir el riesgo entre actividades y fechas.",
+   "fuentes": [
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "medidas de adaptación en la agricultura"
+    },
+    {
+     "fuente": "RESIL",
+     "ubicacion": "policultivos"
+    },
+    {
+     "fuente": "CAF",
+     "ubicacion": "intercropping"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Tabla 5.1, 5.4.4.4 y 5.10.4: diversificación y sistemas mixtos agrícola-ganaderos (confianza alta)"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: diversificación de cultivos"
+    }
+   ]
+  },
+  {
+   "id": "M18",
+   "medida": "Monitoreo de plagas y enfermedades",
+   "amenazas": [
+    "calor",
+    "lluvias_intensas"
+   ],
+   "actividad": [
+    "agricultura",
+    "mani",
+    "horticultura"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Más calor y humedad cambian la presión de plagas: monitorear y usar umbrales.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "monitoreo de plagas"
+    },
+    {
+     "fuente": "CEPAL",
+     "ubicacion": "plagas y enfermedades, p. 41"
+    }
+   ]
+  },
+  {
+   "id": "M19",
+   "medida": "Alerta temprana y mesas técnicas agroclimáticas",
+   "amenazas": [
+    "sequia",
+    "heladas",
+    "granizo",
+    "lluvias_intensas",
+    "calor"
+   ],
+   "actividad": [
+    "todas"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Recibir alertas y participar en mesas locales con INTA, municipio y productores.",
+   "fuentes": [
+    {
+     "fuente": "CAF",
+     "ubicacion": "alerta temprana y mesas agroclimáticas"
+    },
+    {
+     "fuente": "PNA",
+     "ubicacion": "sistemas de alerta temprana"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "Tabla 5.1, 5.14.1 y 5.14.4: servicios climáticos y alerta temprana (confianza media)"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5.4: sistemas de alerta temprana"
+    }
+   ]
+  },
+  {
+   "id": "M20",
+   "medida": "Protección contra heladas tardías (riego por aspersión, coberturas, elección de lote)",
+   "amenazas": [
+    "heladas"
+   ],
+   "actividad": [
+    "horticultura",
+    "agricultura"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Evitar bajos fríos y proteger en noches de riesgo.",
+   "fuentes": [
+    {
+     "fuente": "TALLER",
+     "ubicacion": "priorización"
+    }
+   ]
+  },
+  {
+   "id": "M21",
+   "medida": "Análisis participativo del riesgo climático del campo",
+   "amenazas": [
+    "todas"
+   ],
+   "actividad": [
+    "todas"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Recorrer amenazas, exposición, sensibilidad y capacidad con la familia y el técnico para elegir medidas.",
+   "fuentes": [
+    {
+     "fuente": "SOL8",
+     "ubicacion": "metodología"
+    }
+   ]
+  },
+  {
+   "id": "M22",
+   "medida": "Maní: fecha de siembra y ciclo según balance hídrico de feb-mar",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "El llenado de granos en feb-mar es el período crítico de agua. Ubicar el ciclo para que no coincida con el déficit proyectado.",
+   "fuentes": [
+    {
+     "fuente": "TALLER",
+     "ubicacion": "priorización"
+    }
+   ]
+  },
+  {
+   "id": "M23",
+   "medida": "Maní: planificar arrancado y secado ante lluvias intensas y heladas tempranas",
+   "amenazas": [
+    "lluvias_intensas",
+    "heladas"
+   ],
+   "actividad": [
+    "mani"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Anticipar ventanas de arrancado y secado en andana para evitar pérdidas por lluvias o una helada antes del 20/4.",
+   "fuentes": [
+    {
+     "fuente": "TALLER",
+     "ubicacion": "priorización"
+    }
+   ]
+  }
+ ],
+ "advertencia_ipcc": "IPCC AR6 WGII Cap. 5 (confianza alta): la adaptación implementada en cultivos no alcanzará a compensar todos los efectos negativos del cambio climático. El bot debe decirlo cuando el riesgo sea alto en el largo plazo."
+}

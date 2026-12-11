@@ -1,0 +1,142 @@
+{
+ "departamentos": [
+  {
+   "id": "calamuchita",
+   "nombre": "Calamuchita",
+   "archivo": "amenazas_calamuchita.json"
+  },
+  {
+   "id": "capital",
+   "nombre": "Capital",
+   "archivo": "amenazas_capital.json"
+  },
+  {
+   "id": "colon",
+   "nombre": "Colón",
+   "archivo": "amenazas_colon.json"
+  },
+  {
+   "id": "cruz_del_eje",
+   "nombre": "Cruz del Eje",
+   "archivo": "amenazas_cruz_del_eje.json"
+  },
+  {
+   "id": "general_roca",
+   "nombre": "General Roca",
+   "archivo": "amenazas_general_roca.json"
+  },
+  {
+   "id": "general_san_martin",
+   "nombre": "General San Martín",
+   "archivo": "amenazas_general_san_martin.json"
+  },
+  {
+   "id": "ischilin",
+   "nombre": "Ischilín",
+   "archivo": "amenazas_ischilin.json"
+  },
+  {
+   "id": "juarez_celman",
+   "nombre": "Juárez Celman",
+   "archivo": "amenazas_juarez_celman.json"
+  },
+  {
+   "id": "marcos_juarez",
+   "nombre": "Marcos Juárez",
+   "archivo": "amenazas_marcos_juarez.json"
+  },
+  {
+   "id": "minas",
+   "nombre": "Minas",
+   "archivo": "amenazas_minas.json"
+  },
+  {
+   "id": "pocho",
+   "nombre": "Pocho",
+   "archivo": "amenazas_pocho.json"
+  },
+  {
+   "id": "presidente_roque_saenz_pena",
+   "nombre": "Presidente Roque Sáenz Peña",
+   "archivo": "amenazas_presidente_roque_saenz_pena.json"
+  },
+  {
+   "id": "punilla",
+   "nombre": "Punilla",
+   "archivo": "amenazas_punilla.json"
+  },
+  {
+   "id": "rio_cuarto",
+   "nombre": "Río Cuarto",
+   "archivo": "amenazas_rio_cuarto.json"
+  },
+  {
+   "id": "rio_primero",
+   "nombre": "Río Primero",
+   "archivo": "amenazas_rio_primero.json"
+  },
+  {
+   "id": "rio_seco",
+   "nombre": "Río Seco",
+   "archivo": "amenazas_rio_seco.json"
+  },
+  {
+   "id": "rio_segundo",
+   "nombre": "Río Segundo",
+   "archivo": "amenazas_rio_segundo.json"
+  },
+  {
+   "id": "san_alberto",
+   "nombre": "San Alberto",
+   "archivo": "amenazas_san_alberto.json"
+  },
+  {
+   "id": "san_javier",
+   "nombre": "San Javier",
+   "archivo": "amenazas_san_javier.json"
+  },
+  {
+   "id": "san_justo",
+   "nombre": "San Justo",
+   "archivo": "amenazas_san_justo.json"
+  },
+  {
+   "id": "santa_maria",
+   "nombre": "Santa María",
+   "archivo": "amenazas_santa_maria.json"
+  },
+  {
+   "id": "sobremonte",
+   "nombre": "Sobremonte",
+   "archivo": "amenazas_sobremonte.json"
+  },
+  {
+   "id": "tercero_arriba",
+   "nombre": "Tercero Arriba",
+   "archivo": "amenazas_tercero_arriba.json"
+  },
+  {
+   "id": "totoral",
+   "nombre": "Totoral",
+   "archivo": "amenazas_totoral.json"
+  },
+  {
+   "id": "tulumba",
+   "nombre": "Tulumba",
+   "archivo": "amenazas_tulumba.json"
+  },
+  {
+   "id": "union",
+   "nombre": "Unión",
+   "archivo": "amenazas_union.json"
+  }
+ ],
+ "clases": [
+  "muy baja",
+  "baja",
+  "media",
+  "alta",
+  "muy alta"
+ ],
+ "metodo_clases": "Quintiles del puntaje de cada amenaza sobre los 26 departamentos y los 7 períodos juntos (valor absoluto del ensamble), así el nivel sube si la amenaza crece en el tiempo."
+}
