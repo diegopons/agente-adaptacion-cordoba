@@ -5,6 +5,7 @@ import matplotlib.pyplot as plt, matplotlib.ticker
 from matplotlib.patches import FancyBboxPatch
 AM="/mnt/project-files/agente-climatico/datos/amenazas"; OUT=sys.argv[1]; os.makedirs(OUT,exist_ok=True)
 R=json.load(open("/tmp/s/anom_resumen.json")); V,E=R["V"],R["E"]
+RF=json.load(open("/tmp/s/frio_resumen.json")); VF=RF["V"]
 M=sorted(next(iter(V.values())).keys())
 C={"ssp245":"#257de0","ssp585":"#f47230","hist":"#9a9a9a"}
 SCN={"ssp245":"SSP2-4.5 (intermedio)","ssp585":"SSP5-8.5 (altas emisiones)"}
@@ -101,6 +102,21 @@ def calor(d,nm):
         ax.set_xticks([-0.9]+list(x)); ax.set_xticklabels(["1995-\n2014"]+[l for _,l in HZ]); style(ax); headroom(ax)
         ax.set_title(t,loc="left",fontsize=16,pad=12)
     legend(f); return f
+def valbars(ax,VV,d,i,dd=0):
+    hv=[VV[d][m]["historico"][i] for m in M]; hm=float(np.median(hv))
+    ax.bar(-0.9,hm,0.5,color=C["hist"],zorder=2); ax._labs=[(-0.9,hm,num(hm,dd))]
+    x=np.arange(3); w=0.36
+    for j,s in enumerate(SCN):
+        for xi,(h,_) in zip(x+(j-0.5)*(w+0.03),HZ):
+            v=[VV[d][m][f"{s}_{h}"][i] for m in M]; md,lo,hi=float(np.median(v)),pctl(v,10),pctl(v,90)
+            ax.bar(xi,md,w,color=C[s],zorder=2); ax.plot([xi,xi],[lo,hi],color="#333333",lw=1.6,zorder=3)
+            ax._labs.append((xi,hi,num(md,dd)))
+    ax.set_xticks([-0.9]+list(x)); ax.set_xticklabels(["1995-\n2014"]+[l for _,l in HZ]); style(ax); headroom(ax)
+def frio(d,nm):
+    f=fig(f"{nm}: frío y grados-día","Horas de frío (< 7,2 °C, mayo-agosto) para frutales y\ngrados-día base 10 °C (sep-abr) para cultivos y plagas.\nBarra: mediana de 5 modelos. Línea: rango entre modelos.")
+    for k,(i,t) in enumerate([("horas_frio","Horas de frío por invierno"),("gd10_sep_abr","Grados-día base 10 °C, septiembre-abril")]):
+        ax=f.add_axes([0.1,0.50-k*0.35,0.86,0.25]); valbars(ax,VF,d,i); ax.set_title(t,loc="left",fontsize=16,pad=12)
+    legend(f); return f
 CL=["muy baja","baja","media","alta","muy alta"]; CC=["#fde4c8","#f9b98a","#f47230","#c9471b","#8a2a10"]
 def amenazas(d,nm):
     J=json.load(open(f"{AM}/amenazas_{d}.json"))
@@ -125,9 +141,11 @@ def amenazas(d,nm):
     f.text(0.06,0.095,"corto 2021-40 · medio 2041-60 · largo 2081-2100",fontsize=11,color=TX2)
     return f
 if __name__=="__main__":
+    TEMAS=[("temperatura",temp),("lluvia",lluvia),("heladas",heladas),("olas_calor",calor),("amenazas",amenazas),("frio_gdd",frio)]
+    sel=os.environ.get("TEMAS"); TEMAS=[t for t in TEMAS if not sel or t[0] in sel.split(",")]
     ds=sys.argv[2:] or sorted(E)
     for d in ds:
         nm=json.load(open(f"{AM}/amenazas_{d}.json"))["departamento"]
-        for k,fn in (("temperatura",temp),("lluvia",lluvia),("heladas",heladas),("olas_calor",calor),("amenazas",amenazas)):
+        for k,fn in TEMAS:
             f=fn(d,nm); f.savefig(f"{OUT}/{d}_{k}.png",dpi=150,facecolor="white"); plt.close(f)
     print("ok",len(ds))

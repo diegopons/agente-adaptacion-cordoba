@@ -1,6 +1,6 @@
 # Amenazas climáticas por departamento (Córdoba)
 
-Versión 0.3 (0.1 del 10/12/2026; SPEI, anomalías, heladas y olas de calor agregados el 11/12/2026). Es un borrador para revisar antes de usarlo con productores.
+Versión 0.4 (0.1 del 10/12/2026; SPEI, anomalías, heladas, olas de calor, horas de frío y grados-día agregados el 11/12/2026). Es un borrador para revisar antes de usarlo con productores.
 
 - **Datos:** NASA NEX-GDDP-CMIP6 (diarios, con corrección de sesgo, 0,25°). Modelos: ACCESS-CM2, GFDL-ESM4, MPI-ESM1-2-HR, MRI-ESM2-0 y NorESM2-MM. Variables: tasmax, tasmin, pr y hurs.
 - **Períodos:** referencia 1995-2014. Horizontes: corto 2021-2040, medio 2041-2060 y largo 2081-2100. Escenarios: SSP2-4.5 y SSP5-8.5. Se usan años impares (10 por período).
@@ -18,6 +18,8 @@ Versión 0.3 (0.1 del 10/12/2026; SPEI, anomalías, heladas y olas de calor agre
 - **Heladas (v0.3):** Tmín < 0 °C. `helada_primera_doy` y `helada_ultima_doy` (día del año, promedio de los años con helada; el campo `fecha` da dd/mm), `periodo_libre_heladas` (días desde la última helada hasta la primera del año siguiente, máx. 365) y `anios_con_helada` (%). `fd` y `fd_late` siguen como antes.
 - **Olas de calor (v0.3):** al menos 3 días seguidos con Tmáx y Tmín sobre el percentil 90 del día (ventana de 15 días, 1995-2014, de cada modelo), entre octubre y marzo, criterio tipo SMN. `olas_calor_n` (olas por temporada), `olas_calor_dias` (días en ola por temporada) y `olas_calor_duracion` (días por ola). Cada JSON tiene un bloque `definiciones` con estos criterios.
 - **Gráficos (v0.3):** `graficos/<id>_temperatura.png`, `_lluvia.png`, `_heladas.png`, `_olas_calor.png` y `_amenazas.png` (1080 × 1350 px), generados con `scripts/graficos.py`.
+
+- **Frío y grados-día (v0.4):** temperatura horaria estimada con Tmáx y Tmín (medio coseno, mínima a las 6 h y máxima a las 15 h). `horas_frio` (< 7,2 °C, 1/5 al 31/8), `horas_frio_0_7` (0 a 7,2 °C) y `unidades_frio_utah` (Utah modificado, sumas diarias negativas a 0). Grados-día con Tmedia: `gd10_anual`, `gd10_sep_abr` (verano y plagas), `gd5_anual` y `gd5_may_nov` (cultivos de invierno). Gráfico `graficos/<id>_frio_gdd.png`. Scripts `frio_gdd.py` y `deptos_frio.py`.
 
 ## Pendientes de validación
 - Comparar con ERA5 y estaciones (SMN/INTA). Los días con TX > 35 °C en el sudeste parecen altos para el período histórico.
