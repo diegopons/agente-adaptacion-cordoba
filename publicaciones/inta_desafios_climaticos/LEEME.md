@@ -11,7 +11,7 @@ fragmentos para que el bot pueda buscarlo y citarlo con capítulo y página.
 `fragmentos.json`:
 - `publicacion`: datos bibliográficos y cita sugerida.
 - `capitulos`: id (`c01` a `c17`), título, autores y eje temático.
-- `fragmentos`: `id`, `capitulo`, `pag` (páginas impresas del libro, desde-hasta) y `texto` (~1.100 caracteres).
+- `fragmentos`: `id`, `capitulo`, `pag` (páginas impresas del libro, desde-hasta) y `texto` (~1.100 caracteres). Son 746 fragmentos de los 17 capítulos (págs. 17 a 378, sin la bibliografía).
 - `paginas_pdf_faltantes`: páginas del PDF que todavía no están cargadas.
 
 El bot lo usa con la herramienta `publicacion_inta` (workflow de n8n "Publicación INTA - búsqueda de
@@ -21,7 +21,8 @@ devuelve al modelo los 4 fragmentos más relevantes.
 ## Cómo se regenera
 
 ```
-python scripts/publicacion_inta/paginas.py texto_drive.txt -o paginas.json
+pdftotext libro.pdf libro.txt   # luego marcar cada página (separador \f) con [**Page N**]()
+python scripts/publicacion_inta/paginas.py libro_marcado.txt -o paginas.json
 python scripts/publicacion_inta/fragmentos.py paginas.json scripts/publicacion_inta/capitulos.json -o publicaciones/inta_desafios_climaticos/fragmentos.json
-node pruebas: ver scripts/publicacion_inta/buscar.js (mismo código que el nodo de n8n)
+node scripts/publicacion_inta/probar.js scripts/publicacion_inta/buscar.js publicaciones/inta_desafios_climaticos/fragmentos.json "heladas en trigo"
 ```
