@@ -1,7 +1,7 @@
 {
- "version": "0.2",
- "fecha": "2026-12-10",
- "nota": "Borrador para revisión de Diego. Las páginas solo figuran cuando se pudieron verificar.",
+ "version": "0.3",
+ "fecha": "2026-12-15",
+ "nota": "Borrador para revisión de Diego. Las páginas solo figuran cuando se pudieron verificar. v0.3: se suman medidas para la región pampeana (M24-M29: trigo y cebada, girasol, napas y excesos, cría en bajos, semiárido y tambo). Sus fuentes son generales y faltan referencias específicas del INTA para cada una.",
  "fuentes": {
   "PNA": {
    "titulo": "Plan Nacional de Adaptación y Mitigación al CC (2022)",
@@ -666,7 +666,161 @@
      "ubicacion": "priorización"
     }
    ]
+  },
+  {
+   "id": "M24",
+   "medida": "Trigo y cebada: escalonar fechas de siembra y ciclos para esquivar heladas en espigazón y calor en el llenado",
+   "amenazas": [
+    "heladas",
+    "calor",
+    "sequia"
+   ],
+   "actividad": [
+    "cultivos_invierno",
+    "agricultura"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "Combinar ciclos largos y cortos y varias fechas de siembra para que la espigazón no caiga en el período de heladas tardías y el llenado no coincida con los días de más de 30 °C de octubre y noviembre (índice trigo_tx30_on). Ajustar la fertilización al agua útil a la siembra.",
+   "indicadores": [
+    "trigo_tx30_on",
+    "fd_late",
+    "gd5_may_nov"
+   ],
+   "fuentes": [
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "5.4: ajuste de fechas de siembra y de ciclos (respuesta autónoma)"
+    }
+   ]
+  },
+  {
+   "id": "M25",
+   "medida": "Girasol y cultivos tolerantes a sequía en ambientes de menor aptitud",
+   "amenazas": [
+    "sequia",
+    "calor"
+   ],
+   "actividad": [
+    "agricultura"
+   ],
+   "plazo": "corto",
+   "costo": "bajo",
+   "descripcion": "En lotes arenosos o del oeste, sumar girasol, sorgo o maíz tardío a la rotación, con densidades y fechas acordes al agua disponible, para bajar el riesgo de perder toda la campaña en años secos.",
+   "fuentes": [
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "5.4: cambio de cultivos y variedades"
+    }
+   ]
+  },
+  {
+   "id": "M26",
+   "medida": "Manejo de napas y excesos hídricos a escala de cuenca",
+   "amenazas": [
+    "exceso_hidrico",
+    "lluvias_intensas"
+   ],
+   "actividad": [
+    "agricultura",
+    "ganaderia",
+    "todas"
+   ],
+   "plazo": "medio",
+   "costo": "medio",
+   "descripcion": "Monitorear la napa (freatímetros) antes de sembrar, usar cultivos y pasturas de alto consumo de agua (alfalfa, festuca, agropiro) en lotes con napa cercana y coordinar obras de drenaje con los vecinos y el comité de cuenca, sin pasarle el agua al de abajo.",
+   "indicadores": [
+    "spei12_freq_humeda",
+    "lluvia_anual",
+    "r95p"
+   ],
+   "fuentes": [
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5: inundaciones y excesos en el sudeste de Sudamérica"
+    }
+   ]
+  },
+  {
+   "id": "M27",
+   "medida": "Cría en bajos: pasturas tolerantes a anegamiento y salinidad y manejo por ambientes",
+   "amenazas": [
+    "exceso_hidrico",
+    "sequia"
+   ],
+   "actividad": [
+    "ganaderia"
+   ],
+   "plazo": "medio",
+   "costo": "medio",
+   "descripcion": "En campos bajos (por ejemplo la Cuenca del Salado) implantar agropiro, festuca o lotus en los ambientes que se anegan, apotrerar por ambiente y tener un plan de traslado o venta de hacienda para inundaciones y sequías.",
+   "fuentes": [
+    {
+     "fuente": "FAOCSA",
+     "ubicacion": "Módulo B2, ganadería"
+    }
+   ]
+  },
+  {
+   "id": "M28",
+   "medida": "Semiárido: sistemas mixtos con pasturas perennes, carga flexible y control de la erosión eólica",
+   "amenazas": [
+    "sequia",
+    "calor",
+    "incendios"
+   ],
+   "actividad": [
+    "ganaderia",
+    "agricultura"
+   ],
+   "plazo": "medio",
+   "costo": "medio",
+   "descripcion": "En el oeste de La Pampa y el sudoeste de Buenos Aires, basar la cadena forrajera en pasturas perennes adaptadas (pasto llorón, digitaria) y verdeos de invierno, ajustar la carga según el pasto disponible, dejar cobertura y cortinas contra el viento, y mantener cortafuegos.",
+   "fuentes": [
+    {
+     "fuente": "FAOCSA",
+     "ubicacion": "Módulo B2, ganadería"
+    },
+    {
+     "fuente": "IPCC12",
+     "ubicacion": "12.5: sequías en el centro de Argentina"
+    }
+   ]
+  },
+  {
+   "id": "M29",
+   "medida": "Tambo: enfriamiento de vacas (aspersión y ventilación) y horarios de ordeñe",
+   "amenazas": [
+    "estres_termico_ganado",
+    "calor"
+   ],
+   "actividad": [
+    "ganaderia",
+    "tambo"
+   ],
+   "plazo": "corto",
+   "costo": "medio",
+   "descripcion": "Mojar y ventilar a las vacas en el corral de espera, dar sombra y agua fresca, y correr los ordeñes y la entrega de comida a las horas frescas en los días con ITH alto.",
+   "indicadores": [
+    "thi72",
+    "thi79",
+    "olas_calor_dias"
+   ],
+   "fuentes": [
+    {
+     "fuente": "FAOCSA",
+     "ubicacion": "Módulo B2, ganadería"
+    },
+    {
+     "fuente": "IPCC5",
+     "ubicacion": "5.5.3.4: aumento de días de estrés térmico para animales (confianza alta)"
+    }
+   ]
   }
  ],
- "advertencia_ipcc": "IPCC AR6 WGII Cap. 5 (confianza alta): la adaptación implementada en cultivos no alcanzará a compensar todos los efectos negativos del cambio climático. El bot debe decirlo cuando el riesgo sea alto en el largo plazo."
+ "advertencia_ipcc": "IPCC AR6 WGII Cap. 5 (confianza alta): la adaptación implementada en cultivos no alcanzará a compensar todos los efectos negativos del cambio climático. El bot debe decirlo cuando el riesgo sea alto en el largo plazo.",
+ "regiones": {
+  "cordoba": "todas las medidas M01-M23 (M22-M23 solo maní)",
+  "pampeana": "M01-M21 más M24-M29; M26 y M27 sobre todo en el centro-este de Buenos Aires (Salado) y el sur de Santa Fe; M28 en el oeste de La Pampa y el sudoeste de Buenos Aires"
+ }
 }

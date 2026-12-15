@@ -1,4 +1,4 @@
-# Amenazas climáticas por departamento (Córdoba)
+# Amenazas climáticas por departamento (Córdoba y región pampeana)
 
 Versión 0.5 (0.1 del 10/12/2026; SPEI, anomalías, heladas, olas de calor, horas de frío y grados-día agregados el 11/12/2026; temperaturas corregidas con estaciones INTA el 11/12/2026). Es un borrador para revisar antes de usarlo con productores.
 
@@ -27,3 +27,16 @@ Versión 0.5 (0.1 del 10/12/2026; SPEI, anomalías, heladas, olas de calor, hora
 - ERA5 resultó frío en máximas (sobre todo en sierras y Capital) y cálido en mínimas: no sirve como referencia para corregir. Falta validar con estaciones del oeste y las sierras (SMN Villa Dolores, Córdoba Obs., Pilar) y el ITH con humedad horaria.
 - La clase de sequía se mueve mucho entre horizontes porque mezcla rangos de varios índices con señal débil. Conviene leerla junto con el cambio y el acuerdo entre modelos.
 - Granizo y viento solo se tratan de forma cualitativa.
+
+## Región pampeana (v0.6, 15/12/2026)
+
+Buenos Aires (135 partidos), Santa Fe (19 departamentos), Entre Ríos (17) y La Pampa (22), en `amenazas/<provincia>/amenazas_<departamento>.json`, con el mismo formato que Córdoba v0.5. Gráficos en `graficos/<provincia>/<departamento>_<tema>.png`. `indice.json` conserva la lista de Córdoba en `departamentos` y suma `provincias` con todos los archivos.
+
+- **Misma metodología que Córdoba:** NEX-GDDP-CMIP6, los mismos 5 modelos, escenarios, horizontes, índices, SPEI, anomalías, heladas, olas de calor, frío y grados-día. Todo se calcula en un solo paso (`scripts/region_pampeana/proc.py`).
+- **Límites:** capa `ign:departamento` del IGN (WFS). Los ids son el nombre en minúsculas, sin tildes y con guiones bajos. El id completo para el bot es `provincia/departamento` (por ejemplo `buenos_aires/pergamino`).
+- **Corrección con estaciones INTA:** 20 estaciones convencionales con datos 1995-2014 (SIGA): Pergamino, Balcarce, Barrow, Bordenave, Hilario Ascasubi, Castelar, San Pedro y General Villegas (Buenos Aires); Oliveros, Zavalla, Rafaela, Reconquista y Las Rosas (Santa Fe); Paraná, Concordia y Concepción del Uruguay (Entre Ríos); Anguil (La Pampa); Marcos Juárez, Manfredi y Villa Mercedes. General Pico no tiene suficientes datos. NEX resultó más cálido que las estaciones casi en todas: Tmáx anual unos 1 °C (1,4 °C en dic-feb) y Tmín unos 1 °C (más en invierno). Balcarce y Barrow casi no tienen sesgo. A diferencia de Córdoba (un solo corrimiento regional), el corrimiento mensual de cada modelo se interpola entre estaciones por distancia inversa. En validación cruzada (dejando una estación afuera) el error medio fue 0,41 °C en Tmáx y 0,60 °C en Tmín, contra 0,43 y 0,64 °C con la mediana regional y 0,98 y 1,11 °C sin corregir. Se corrige lo mismo que en Córdoba v0.5 y no se corrigen ITH, olas de calor, SPEI ni balance hídrico. Tabla en `validacion/estaciones_pampeana_vs_nex.json`.
+- **Sin estaciones cerca:** el oeste de La Pampa (Chical Co, Chalileo, Puelén, Limay Mahuida, Curacó) y el sur de Buenos Aires usan la corrección de Anguil, Bordenave e Hilario Ascasubi. ERA5 no se usó porque en Córdoba dio máximas demasiado frías.
+- **Índice nuevo:** `trigo_tx30_on`, días con máxima > 30 °C en octubre y noviembre (espigazón y llenado del trigo).
+- **Clases:** quintiles sobre los 193 departamentos de las 4 provincias más los 26 de Córdoba (recalculados con este método) y los 7 períodos. Los archivos de Córdoba siguen con sus clases v0.5, relativas a Córdoba: no conviene comparar clases entre Córdoba y las otras provincias; los índices sí son comparables.
+- **Control:** Córdoba recalculada con este procesamiento reproduce la v0.5 en lluvia, SPEI, ITH y olas de calor (diferencias casi nulas). Las temperaturas difieren poco por la corrección distinta (media anual −0,1 °C, días con helada +3 por año en la mediana). Detalle en `validacion/control_cordoba_metodo_pampeana.json`.
+- **Ojo con el SPEI:** con ETP de Hargreaves el calentamiento sube la ETP, así que la sequía por SPEI aumenta hacia fin de siglo aunque la lluvia no baje (por ejemplo Pergamino: lluvia +3 % y meses con SPEI-12 ≤ −1 de 18 a 30 % en SSP5-8.5 2081-2100). Es una señal a leer con cuidado, igual que en Córdoba.

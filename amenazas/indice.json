@@ -138,5 +138,1594 @@
   "alta",
   "muy alta"
  ],
- "metodo_clases": "Quintiles del puntaje de cada amenaza sobre los 26 departamentos y los 7 períodos juntos (valor absoluto del ensamble), así el nivel sube si la amenaza crece en el tiempo."
+ "metodo_clases": "Quintiles del puntaje de cada amenaza sobre los 26 departamentos y los 7 períodos juntos (valor absoluto del ensamble), así el nivel sube si la amenaza crece en el tiempo.",
+ "provincias": [
+  {
+   "id": "cordoba",
+   "nombre": "Córdoba",
+   "unidad": "departamento",
+   "n": 26,
+   "nota": "Datos v0.5 (corrección con 6 estaciones INTA, clases relativas a los 26 departamentos de Córdoba).",
+   "departamentos": [
+    {
+     "id": "calamuchita",
+     "id_completo": "cordoba/calamuchita",
+     "nombre": "Calamuchita",
+     "archivo": "amenazas_calamuchita.json",
+     "graficos": "graficos/calamuchita_<tema>.png"
+    },
+    {
+     "id": "capital",
+     "id_completo": "cordoba/capital",
+     "nombre": "Capital",
+     "archivo": "amenazas_capital.json",
+     "graficos": "graficos/capital_<tema>.png"
+    },
+    {
+     "id": "colon",
+     "id_completo": "cordoba/colon",
+     "nombre": "Colón",
+     "archivo": "amenazas_colon.json",
+     "graficos": "graficos/colon_<tema>.png"
+    },
+    {
+     "id": "cruz_del_eje",
+     "id_completo": "cordoba/cruz_del_eje",
+     "nombre": "Cruz del Eje",
+     "archivo": "amenazas_cruz_del_eje.json",
+     "graficos": "graficos/cruz_del_eje_<tema>.png"
+    },
+    {
+     "id": "general_roca",
+     "id_completo": "cordoba/general_roca",
+     "nombre": "General Roca",
+     "archivo": "amenazas_general_roca.json",
+     "graficos": "graficos/general_roca_<tema>.png"
+    },
+    {
+     "id": "general_san_martin",
+     "id_completo": "cordoba/general_san_martin",
+     "nombre": "General San Martín",
+     "archivo": "amenazas_general_san_martin.json",
+     "graficos": "graficos/general_san_martin_<tema>.png"
+    },
+    {
+     "id": "ischilin",
+     "id_completo": "cordoba/ischilin",
+     "nombre": "Ischilín",
+     "archivo": "amenazas_ischilin.json",
+     "graficos": "graficos/ischilin_<tema>.png"
+    },
+    {
+     "id": "juarez_celman",
+     "id_completo": "cordoba/juarez_celman",
+     "nombre": "Juárez Celman",
+     "archivo": "amenazas_juarez_celman.json",
+     "graficos": "graficos/juarez_celman_<tema>.png"
+    },
+    {
+     "id": "marcos_juarez",
+     "id_completo": "cordoba/marcos_juarez",
+     "nombre": "Marcos Juárez",
+     "archivo": "amenazas_marcos_juarez.json",
+     "graficos": "graficos/marcos_juarez_<tema>.png"
+    },
+    {
+     "id": "minas",
+     "id_completo": "cordoba/minas",
+     "nombre": "Minas",
+     "archivo": "amenazas_minas.json",
+     "graficos": "graficos/minas_<tema>.png"
+    },
+    {
+     "id": "pocho",
+     "id_completo": "cordoba/pocho",
+     "nombre": "Pocho",
+     "archivo": "amenazas_pocho.json",
+     "graficos": "graficos/pocho_<tema>.png"
+    },
+    {
+     "id": "presidente_roque_saenz_pena",
+     "id_completo": "cordoba/presidente_roque_saenz_pena",
+     "nombre": "Presidente Roque Sáenz Peña",
+     "archivo": "amenazas_presidente_roque_saenz_pena.json",
+     "graficos": "graficos/presidente_roque_saenz_pena_<tema>.png"
+    },
+    {
+     "id": "punilla",
+     "id_completo": "cordoba/punilla",
+     "nombre": "Punilla",
+     "archivo": "amenazas_punilla.json",
+     "graficos": "graficos/punilla_<tema>.png"
+    },
+    {
+     "id": "rio_cuarto",
+     "id_completo": "cordoba/rio_cuarto",
+     "nombre": "Río Cuarto",
+     "archivo": "amenazas_rio_cuarto.json",
+     "graficos": "graficos/rio_cuarto_<tema>.png"
+    },
+    {
+     "id": "rio_primero",
+     "id_completo": "cordoba/rio_primero",
+     "nombre": "Río Primero",
+     "archivo": "amenazas_rio_primero.json",
+     "graficos": "graficos/rio_primero_<tema>.png"
+    },
+    {
+     "id": "rio_seco",
+     "id_completo": "cordoba/rio_seco",
+     "nombre": "Río Seco",
+     "archivo": "amenazas_rio_seco.json",
+     "graficos": "graficos/rio_seco_<tema>.png"
+    },
+    {
+     "id": "rio_segundo",
+     "id_completo": "cordoba/rio_segundo",
+     "nombre": "Río Segundo",
+     "archivo": "amenazas_rio_segundo.json",
+     "graficos": "graficos/rio_segundo_<tema>.png"
+    },
+    {
+     "id": "san_alberto",
+     "id_completo": "cordoba/san_alberto",
+     "nombre": "San Alberto",
+     "archivo": "amenazas_san_alberto.json",
+     "graficos": "graficos/san_alberto_<tema>.png"
+    },
+    {
+     "id": "san_javier",
+     "id_completo": "cordoba/san_javier",
+     "nombre": "San Javier",
+     "archivo": "amenazas_san_javier.json",
+     "graficos": "graficos/san_javier_<tema>.png"
+    },
+    {
+     "id": "san_justo",
+     "id_completo": "cordoba/san_justo",
+     "nombre": "San Justo",
+     "archivo": "amenazas_san_justo.json",
+     "graficos": "graficos/san_justo_<tema>.png"
+    },
+    {
+     "id": "santa_maria",
+     "id_completo": "cordoba/santa_maria",
+     "nombre": "Santa María",
+     "archivo": "amenazas_santa_maria.json",
+     "graficos": "graficos/santa_maria_<tema>.png"
+    },
+    {
+     "id": "sobremonte",
+     "id_completo": "cordoba/sobremonte",
+     "nombre": "Sobremonte",
+     "archivo": "amenazas_sobremonte.json",
+     "graficos": "graficos/sobremonte_<tema>.png"
+    },
+    {
+     "id": "tercero_arriba",
+     "id_completo": "cordoba/tercero_arriba",
+     "nombre": "Tercero Arriba",
+     "archivo": "amenazas_tercero_arriba.json",
+     "graficos": "graficos/tercero_arriba_<tema>.png"
+    },
+    {
+     "id": "totoral",
+     "id_completo": "cordoba/totoral",
+     "nombre": "Totoral",
+     "archivo": "amenazas_totoral.json",
+     "graficos": "graficos/totoral_<tema>.png"
+    },
+    {
+     "id": "tulumba",
+     "id_completo": "cordoba/tulumba",
+     "nombre": "Tulumba",
+     "archivo": "amenazas_tulumba.json",
+     "graficos": "graficos/tulumba_<tema>.png"
+    },
+    {
+     "id": "union",
+     "id_completo": "cordoba/union",
+     "nombre": "Unión",
+     "archivo": "amenazas_union.json",
+     "graficos": "graficos/union_<tema>.png"
+    }
+   ]
+  },
+  {
+   "id": "buenos_aires",
+   "nombre": "Buenos Aires",
+   "unidad": "partido",
+   "n": 135,
+   "nota": "Datos v0.6 (corrección con estaciones INTA de la región, clases relativas a toda la región pampeana).",
+   "departamentos": [
+    {
+     "id": "25_de_mayo",
+     "id_completo": "buenos_aires/25_de_mayo",
+     "nombre": "25 de Mayo",
+     "archivo": "buenos_aires/amenazas_25_de_mayo.json",
+     "graficos": "graficos/buenos_aires/25_de_mayo_<tema>.png"
+    },
+    {
+     "id": "9_de_julio",
+     "id_completo": "buenos_aires/9_de_julio",
+     "nombre": "9 de Julio",
+     "archivo": "buenos_aires/amenazas_9_de_julio.json",
+     "graficos": "graficos/buenos_aires/9_de_julio_<tema>.png"
+    },
+    {
+     "id": "adolfo_alsina",
+     "id_completo": "buenos_aires/adolfo_alsina",
+     "nombre": "Adolfo Alsina",
+     "archivo": "buenos_aires/amenazas_adolfo_alsina.json",
+     "graficos": "graficos/buenos_aires/adolfo_alsina_<tema>.png"
+    },
+    {
+     "id": "adolfo_gonzales_chaves",
+     "id_completo": "buenos_aires/adolfo_gonzales_chaves",
+     "nombre": "Adolfo Gonzales Chaves",
+     "archivo": "buenos_aires/amenazas_adolfo_gonzales_chaves.json",
+     "graficos": "graficos/buenos_aires/adolfo_gonzales_chaves_<tema>.png"
+    },
+    {
+     "id": "alberti",
+     "id_completo": "buenos_aires/alberti",
+     "nombre": "Alberti",
+     "archivo": "buenos_aires/amenazas_alberti.json",
+     "graficos": "graficos/buenos_aires/alberti_<tema>.png"
+    },
+    {
+     "id": "almirante_brown",
+     "id_completo": "buenos_aires/almirante_brown",
+     "nombre": "Almirante Brown",
+     "archivo": "buenos_aires/amenazas_almirante_brown.json",
+     "graficos": "graficos/buenos_aires/almirante_brown_<tema>.png"
+    },
+    {
+     "id": "arrecifes",
+     "id_completo": "buenos_aires/arrecifes",
+     "nombre": "Arrecifes",
+     "archivo": "buenos_aires/amenazas_arrecifes.json",
+     "graficos": "graficos/buenos_aires/arrecifes_<tema>.png"
+    },
+    {
+     "id": "avellaneda",
+     "id_completo": "buenos_aires/avellaneda",
+     "nombre": "Avellaneda",
+     "archivo": "buenos_aires/amenazas_avellaneda.json",
+     "graficos": "graficos/buenos_aires/avellaneda_<tema>.png"
+    },
+    {
+     "id": "ayacucho",
+     "id_completo": "buenos_aires/ayacucho",
+     "nombre": "Ayacucho",
+     "archivo": "buenos_aires/amenazas_ayacucho.json",
+     "graficos": "graficos/buenos_aires/ayacucho_<tema>.png"
+    },
+    {
+     "id": "azul",
+     "id_completo": "buenos_aires/azul",
+     "nombre": "Azul",
+     "archivo": "buenos_aires/amenazas_azul.json",
+     "graficos": "graficos/buenos_aires/azul_<tema>.png"
+    },
+    {
+     "id": "bahia_blanca",
+     "id_completo": "buenos_aires/bahia_blanca",
+     "nombre": "Bahía Blanca",
+     "archivo": "buenos_aires/amenazas_bahia_blanca.json",
+     "graficos": "graficos/buenos_aires/bahia_blanca_<tema>.png"
+    },
+    {
+     "id": "balcarce",
+     "id_completo": "buenos_aires/balcarce",
+     "nombre": "Balcarce",
+     "archivo": "buenos_aires/amenazas_balcarce.json",
+     "graficos": "graficos/buenos_aires/balcarce_<tema>.png"
+    },
+    {
+     "id": "baradero",
+     "id_completo": "buenos_aires/baradero",
+     "nombre": "Baradero",
+     "archivo": "buenos_aires/amenazas_baradero.json",
+     "graficos": "graficos/buenos_aires/baradero_<tema>.png"
+    },
+    {
+     "id": "benito_juarez",
+     "id_completo": "buenos_aires/benito_juarez",
+     "nombre": "Benito Juárez",
+     "archivo": "buenos_aires/amenazas_benito_juarez.json",
+     "graficos": "graficos/buenos_aires/benito_juarez_<tema>.png"
+    },
+    {
+     "id": "berazategui",
+     "id_completo": "buenos_aires/berazategui",
+     "nombre": "Berazategui",
+     "archivo": "buenos_aires/amenazas_berazategui.json",
+     "graficos": "graficos/buenos_aires/berazategui_<tema>.png"
+    },
+    {
+     "id": "berisso",
+     "id_completo": "buenos_aires/berisso",
+     "nombre": "Berisso",
+     "archivo": "buenos_aires/amenazas_berisso.json",
+     "graficos": "graficos/buenos_aires/berisso_<tema>.png"
+    },
+    {
+     "id": "bolivar",
+     "id_completo": "buenos_aires/bolivar",
+     "nombre": "Bolívar",
+     "archivo": "buenos_aires/amenazas_bolivar.json",
+     "graficos": "graficos/buenos_aires/bolivar_<tema>.png"
+    },
+    {
+     "id": "bragado",
+     "id_completo": "buenos_aires/bragado",
+     "nombre": "Bragado",
+     "archivo": "buenos_aires/amenazas_bragado.json",
+     "graficos": "graficos/buenos_aires/bragado_<tema>.png"
+    },
+    {
+     "id": "brandsen",
+     "id_completo": "buenos_aires/brandsen",
+     "nombre": "Brandsen",
+     "archivo": "buenos_aires/amenazas_brandsen.json",
+     "graficos": "graficos/buenos_aires/brandsen_<tema>.png"
+    },
+    {
+     "id": "campana",
+     "id_completo": "buenos_aires/campana",
+     "nombre": "Campana",
+     "archivo": "buenos_aires/amenazas_campana.json",
+     "graficos": "graficos/buenos_aires/campana_<tema>.png"
+    },
+    {
+     "id": "capitan_sarmiento",
+     "id_completo": "buenos_aires/capitan_sarmiento",
+     "nombre": "Capitán Sarmiento",
+     "archivo": "buenos_aires/amenazas_capitan_sarmiento.json",
+     "graficos": "graficos/buenos_aires/capitan_sarmiento_<tema>.png"
+    },
+    {
+     "id": "carlos_casares",
+     "id_completo": "buenos_aires/carlos_casares",
+     "nombre": "Carlos Casares",
+     "archivo": "buenos_aires/amenazas_carlos_casares.json",
+     "graficos": "graficos/buenos_aires/carlos_casares_<tema>.png"
+    },
+    {
+     "id": "carlos_tejedor",
+     "id_completo": "buenos_aires/carlos_tejedor",
+     "nombre": "Carlos Tejedor",
+     "archivo": "buenos_aires/amenazas_carlos_tejedor.json",
+     "graficos": "graficos/buenos_aires/carlos_tejedor_<tema>.png"
+    },
+    {
+     "id": "carmen_de_areco",
+     "id_completo": "buenos_aires/carmen_de_areco",
+     "nombre": "Carmen de Areco",
+     "archivo": "buenos_aires/amenazas_carmen_de_areco.json",
+     "graficos": "graficos/buenos_aires/carmen_de_areco_<tema>.png"
+    },
+    {
+     "id": "castelli",
+     "id_completo": "buenos_aires/castelli",
+     "nombre": "Castelli",
+     "archivo": "buenos_aires/amenazas_castelli.json",
+     "graficos": "graficos/buenos_aires/castelli_<tema>.png"
+    },
+    {
+     "id": "canuelas",
+     "id_completo": "buenos_aires/canuelas",
+     "nombre": "Cañuelas",
+     "archivo": "buenos_aires/amenazas_canuelas.json",
+     "graficos": "graficos/buenos_aires/canuelas_<tema>.png"
+    },
+    {
+     "id": "chacabuco",
+     "id_completo": "buenos_aires/chacabuco",
+     "nombre": "Chacabuco",
+     "archivo": "buenos_aires/amenazas_chacabuco.json",
+     "graficos": "graficos/buenos_aires/chacabuco_<tema>.png"
+    },
+    {
+     "id": "chascomus",
+     "id_completo": "buenos_aires/chascomus",
+     "nombre": "Chascomús",
+     "archivo": "buenos_aires/amenazas_chascomus.json",
+     "graficos": "graficos/buenos_aires/chascomus_<tema>.png"
+    },
+    {
+     "id": "chivilcoy",
+     "id_completo": "buenos_aires/chivilcoy",
+     "nombre": "Chivilcoy",
+     "archivo": "buenos_aires/amenazas_chivilcoy.json",
+     "graficos": "graficos/buenos_aires/chivilcoy_<tema>.png"
+    },
+    {
+     "id": "colon",
+     "id_completo": "buenos_aires/colon",
+     "nombre": "Colón",
+     "archivo": "buenos_aires/amenazas_colon.json",
+     "graficos": "graficos/buenos_aires/colon_<tema>.png"
+    },
+    {
+     "id": "coronel_dorrego",
+     "id_completo": "buenos_aires/coronel_dorrego",
+     "nombre": "Coronel Dorrego",
+     "archivo": "buenos_aires/amenazas_coronel_dorrego.json",
+     "graficos": "graficos/buenos_aires/coronel_dorrego_<tema>.png"
+    },
+    {
+     "id": "coronel_pringles",
+     "id_completo": "buenos_aires/coronel_pringles",
+     "nombre": "Coronel Pringles",
+     "archivo": "buenos_aires/amenazas_coronel_pringles.json",
+     "graficos": "graficos/buenos_aires/coronel_pringles_<tema>.png"
+    },
+    {
+     "id": "coronel_suarez",
+     "id_completo": "buenos_aires/coronel_suarez",
+     "nombre": "Coronel Suárez",
+     "archivo": "buenos_aires/amenazas_coronel_suarez.json",
+     "graficos": "graficos/buenos_aires/coronel_suarez_<tema>.png"
+    },
+    {
+     "id": "coronel_de_marina_leonardo_rosales",
+     "id_completo": "buenos_aires/coronel_de_marina_leonardo_rosales",
+     "nombre": "Coronel de Marina Leonardo Rosales",
+     "archivo": "buenos_aires/amenazas_coronel_de_marina_leonardo_rosales.json",
+     "graficos": "graficos/buenos_aires/coronel_de_marina_leonardo_rosales_<tema>.png"
+    },
+    {
+     "id": "daireaux",
+     "id_completo": "buenos_aires/daireaux",
+     "nombre": "Daireaux",
+     "archivo": "buenos_aires/amenazas_daireaux.json",
+     "graficos": "graficos/buenos_aires/daireaux_<tema>.png"
+    },
+    {
+     "id": "dolores",
+     "id_completo": "buenos_aires/dolores",
+     "nombre": "Dolores",
+     "archivo": "buenos_aires/amenazas_dolores.json",
+     "graficos": "graficos/buenos_aires/dolores_<tema>.png"
+    },
+    {
+     "id": "ensenada",
+     "id_completo": "buenos_aires/ensenada",
+     "nombre": "Ensenada",
+     "archivo": "buenos_aires/amenazas_ensenada.json",
+     "graficos": "graficos/buenos_aires/ensenada_<tema>.png"
+    },
+    {
+     "id": "escobar",
+     "id_completo": "buenos_aires/escobar",
+     "nombre": "Escobar",
+     "archivo": "buenos_aires/amenazas_escobar.json",
+     "graficos": "graficos/buenos_aires/escobar_<tema>.png"
+    },
+    {
+     "id": "esteban_echeverria",
+     "id_completo": "buenos_aires/esteban_echeverria",
+     "nombre": "Esteban Echeverría",
+     "archivo": "buenos_aires/amenazas_esteban_echeverria.json",
+     "graficos": "graficos/buenos_aires/esteban_echeverria_<tema>.png"
+    },
+    {
+     "id": "exaltacion_de_la_cruz",
+     "id_completo": "buenos_aires/exaltacion_de_la_cruz",
+     "nombre": "Exaltación de la Cruz",
+     "archivo": "buenos_aires/amenazas_exaltacion_de_la_cruz.json",
+     "graficos": "graficos/buenos_aires/exaltacion_de_la_cruz_<tema>.png"
+    },
+    {
+     "id": "ezeiza",
+     "id_completo": "buenos_aires/ezeiza",
+     "nombre": "Ezeiza",
+     "archivo": "buenos_aires/amenazas_ezeiza.json",
+     "graficos": "graficos/buenos_aires/ezeiza_<tema>.png"
+    },
+    {
+     "id": "florencio_varela",
+     "id_completo": "buenos_aires/florencio_varela",
+     "nombre": "Florencio Varela",
+     "archivo": "buenos_aires/amenazas_florencio_varela.json",
+     "graficos": "graficos/buenos_aires/florencio_varela_<tema>.png"
+    },
+    {
+     "id": "florentino_ameghino",
+     "id_completo": "buenos_aires/florentino_ameghino",
+     "nombre": "Florentino Ameghino",
+     "archivo": "buenos_aires/amenazas_florentino_ameghino.json",
+     "graficos": "graficos/buenos_aires/florentino_ameghino_<tema>.png"
+    },
+    {
+     "id": "general_alvarado",
+     "id_completo": "buenos_aires/general_alvarado",
+     "nombre": "General Alvarado",
+     "archivo": "buenos_aires/amenazas_general_alvarado.json",
+     "graficos": "graficos/buenos_aires/general_alvarado_<tema>.png"
+    },
+    {
+     "id": "general_alvear",
+     "id_completo": "buenos_aires/general_alvear",
+     "nombre": "General Alvear",
+     "archivo": "buenos_aires/amenazas_general_alvear.json",
+     "graficos": "graficos/buenos_aires/general_alvear_<tema>.png"
+    },
+    {
+     "id": "general_arenales",
+     "id_completo": "buenos_aires/general_arenales",
+     "nombre": "General Arenales",
+     "archivo": "buenos_aires/amenazas_general_arenales.json",
+     "graficos": "graficos/buenos_aires/general_arenales_<tema>.png"
+    },
+    {
+     "id": "general_belgrano",
+     "id_completo": "buenos_aires/general_belgrano",
+     "nombre": "General Belgrano",
+     "archivo": "buenos_aires/amenazas_general_belgrano.json",
+     "graficos": "graficos/buenos_aires/general_belgrano_<tema>.png"
+    },
+    {
+     "id": "general_guido",
+     "id_completo": "buenos_aires/general_guido",
+     "nombre": "General Guido",
+     "archivo": "buenos_aires/amenazas_general_guido.json",
+     "graficos": "graficos/buenos_aires/general_guido_<tema>.png"
+    },
+    {
+     "id": "general_juan_madariaga",
+     "id_completo": "buenos_aires/general_juan_madariaga",
+     "nombre": "General Juan Madariaga",
+     "archivo": "buenos_aires/amenazas_general_juan_madariaga.json",
+     "graficos": "graficos/buenos_aires/general_juan_madariaga_<tema>.png"
+    },
+    {
+     "id": "general_la_madrid",
+     "id_completo": "buenos_aires/general_la_madrid",
+     "nombre": "General La Madrid",
+     "archivo": "buenos_aires/amenazas_general_la_madrid.json",
+     "graficos": "graficos/buenos_aires/general_la_madrid_<tema>.png"
+    },
+    {
+     "id": "general_las_heras",
+     "id_completo": "buenos_aires/general_las_heras",
+     "nombre": "General Las Heras",
+     "archivo": "buenos_aires/amenazas_general_las_heras.json",
+     "graficos": "graficos/buenos_aires/general_las_heras_<tema>.png"
+    },
+    {
+     "id": "general_lavalle",
+     "id_completo": "buenos_aires/general_lavalle",
+     "nombre": "General Lavalle",
+     "archivo": "buenos_aires/amenazas_general_lavalle.json",
+     "graficos": "graficos/buenos_aires/general_lavalle_<tema>.png"
+    },
+    {
+     "id": "general_paz",
+     "id_completo": "buenos_aires/general_paz",
+     "nombre": "General Paz",
+     "archivo": "buenos_aires/amenazas_general_paz.json",
+     "graficos": "graficos/buenos_aires/general_paz_<tema>.png"
+    },
+    {
+     "id": "general_pinto",
+     "id_completo": "buenos_aires/general_pinto",
+     "nombre": "General Pinto",
+     "archivo": "buenos_aires/amenazas_general_pinto.json",
+     "graficos": "graficos/buenos_aires/general_pinto_<tema>.png"
+    },
+    {
+     "id": "general_pueyrredon",
+     "id_completo": "buenos_aires/general_pueyrredon",
+     "nombre": "General Pueyrredón",
+     "archivo": "buenos_aires/amenazas_general_pueyrredon.json",
+     "graficos": "graficos/buenos_aires/general_pueyrredon_<tema>.png"
+    },
+    {
+     "id": "general_rodriguez",
+     "id_completo": "buenos_aires/general_rodriguez",
+     "nombre": "General Rodríguez",
+     "archivo": "buenos_aires/amenazas_general_rodriguez.json",
+     "graficos": "graficos/buenos_aires/general_rodriguez_<tema>.png"
+    },
+    {
+     "id": "general_san_martin",
+     "id_completo": "buenos_aires/general_san_martin",
+     "nombre": "General San Martín",
+     "archivo": "buenos_aires/amenazas_general_san_martin.json",
+     "graficos": "graficos/buenos_aires/general_san_martin_<tema>.png"
+    },
+    {
+     "id": "general_viamonte",
+     "id_completo": "buenos_aires/general_viamonte",
+     "nombre": "General Viamonte",
+     "archivo": "buenos_aires/amenazas_general_viamonte.json",
+     "graficos": "graficos/buenos_aires/general_viamonte_<tema>.png"
+    },
+    {
+     "id": "general_villegas",
+     "id_completo": "buenos_aires/general_villegas",
+     "nombre": "General Villegas",
+     "archivo": "buenos_aires/amenazas_general_villegas.json",
+     "graficos": "graficos/buenos_aires/general_villegas_<tema>.png"
+    },
+    {
+     "id": "guamini",
+     "id_completo": "buenos_aires/guamini",
+     "nombre": "Guaminí",
+     "archivo": "buenos_aires/amenazas_guamini.json",
+     "graficos": "graficos/buenos_aires/guamini_<tema>.png"
+    },
+    {
+     "id": "hipolito_yrigoyen",
+     "id_completo": "buenos_aires/hipolito_yrigoyen",
+     "nombre": "Hipólito Yrigoyen",
+     "archivo": "buenos_aires/amenazas_hipolito_yrigoyen.json",
+     "graficos": "graficos/buenos_aires/hipolito_yrigoyen_<tema>.png"
+    },
+    {
+     "id": "hurlingham",
+     "id_completo": "buenos_aires/hurlingham",
+     "nombre": "Hurlingham",
+     "archivo": "buenos_aires/amenazas_hurlingham.json",
+     "graficos": "graficos/buenos_aires/hurlingham_<tema>.png"
+    },
+    {
+     "id": "ituzaingo",
+     "id_completo": "buenos_aires/ituzaingo",
+     "nombre": "Ituzaingó",
+     "archivo": "buenos_aires/amenazas_ituzaingo.json",
+     "graficos": "graficos/buenos_aires/ituzaingo_<tema>.png"
+    },
+    {
+     "id": "jose_c_paz",
+     "id_completo": "buenos_aires/jose_c_paz",
+     "nombre": "José C. Paz",
+     "archivo": "buenos_aires/amenazas_jose_c_paz.json",
+     "graficos": "graficos/buenos_aires/jose_c_paz_<tema>.png"
+    },
+    {
+     "id": "junin",
+     "id_completo": "buenos_aires/junin",
+     "nombre": "Junín",
+     "archivo": "buenos_aires/amenazas_junin.json",
+     "graficos": "graficos/buenos_aires/junin_<tema>.png"
+    },
+    {
+     "id": "la_costa",
+     "id_completo": "buenos_aires/la_costa",
+     "nombre": "La Costa",
+     "archivo": "buenos_aires/amenazas_la_costa.json",
+     "graficos": "graficos/buenos_aires/la_costa_<tema>.png"
+    },
+    {
+     "id": "la_matanza",
+     "id_completo": "buenos_aires/la_matanza",
+     "nombre": "La Matanza",
+     "archivo": "buenos_aires/amenazas_la_matanza.json",
+     "graficos": "graficos/buenos_aires/la_matanza_<tema>.png"
+    },
+    {
+     "id": "la_plata",
+     "id_completo": "buenos_aires/la_plata",
+     "nombre": "La Plata",
+     "archivo": "buenos_aires/amenazas_la_plata.json",
+     "graficos": "graficos/buenos_aires/la_plata_<tema>.png"
+    },
+    {
+     "id": "lanus",
+     "id_completo": "buenos_aires/lanus",
+     "nombre": "Lanús",
+     "archivo": "buenos_aires/amenazas_lanus.json",
+     "graficos": "graficos/buenos_aires/lanus_<tema>.png"
+    },
+    {
+     "id": "laprida",
+     "id_completo": "buenos_aires/laprida",
+     "nombre": "Laprida",
+     "archivo": "buenos_aires/amenazas_laprida.json",
+     "graficos": "graficos/buenos_aires/laprida_<tema>.png"
+    },
+    {
+     "id": "las_flores",
+     "id_completo": "buenos_aires/las_flores",
+     "nombre": "Las Flores",
+     "archivo": "buenos_aires/amenazas_las_flores.json",
+     "graficos": "graficos/buenos_aires/las_flores_<tema>.png"
+    },
+    {
+     "id": "leandro_n_alem",
+     "id_completo": "buenos_aires/leandro_n_alem",
+     "nombre": "Leandro N. Alem",
+     "archivo": "buenos_aires/amenazas_leandro_n_alem.json",
+     "graficos": "graficos/buenos_aires/leandro_n_alem_<tema>.png"
+    },
+    {
+     "id": "lezama",
+     "id_completo": "buenos_aires/lezama",
+     "nombre": "Lezama",
+     "archivo": "buenos_aires/amenazas_lezama.json",
+     "graficos": "graficos/buenos_aires/lezama_<tema>.png"
+    },
+    {
+     "id": "lincoln",
+     "id_completo": "buenos_aires/lincoln",
+     "nombre": "Lincoln",
+     "archivo": "buenos_aires/amenazas_lincoln.json",
+     "graficos": "graficos/buenos_aires/lincoln_<tema>.png"
+    },
+    {
+     "id": "loberia",
+     "id_completo": "buenos_aires/loberia",
+     "nombre": "Lobería",
+     "archivo": "buenos_aires/amenazas_loberia.json",
+     "graficos": "graficos/buenos_aires/loberia_<tema>.png"
+    },
+    {
+     "id": "lobos",
+     "id_completo": "buenos_aires/lobos",
+     "nombre": "Lobos",
+     "archivo": "buenos_aires/amenazas_lobos.json",
+     "graficos": "graficos/buenos_aires/lobos_<tema>.png"
+    },
+    {
+     "id": "lomas_de_zamora",
+     "id_completo": "buenos_aires/lomas_de_zamora",
+     "nombre": "Lomas de Zamora",
+     "archivo": "buenos_aires/amenazas_lomas_de_zamora.json",
+     "graficos": "graficos/buenos_aires/lomas_de_zamora_<tema>.png"
+    },
+    {
+     "id": "lujan",
+     "id_completo": "buenos_aires/lujan",
+     "nombre": "Luján",
+     "archivo": "buenos_aires/amenazas_lujan.json",
+     "graficos": "graficos/buenos_aires/lujan_<tema>.png"
+    },
+    {
+     "id": "magdalena",
+     "id_completo": "buenos_aires/magdalena",
+     "nombre": "Magdalena",
+     "archivo": "buenos_aires/amenazas_magdalena.json",
+     "graficos": "graficos/buenos_aires/magdalena_<tema>.png"
+    },
+    {
+     "id": "maipu",
+     "id_completo": "buenos_aires/maipu",
+     "nombre": "Maipú",
+     "archivo": "buenos_aires/amenazas_maipu.json",
+     "graficos": "graficos/buenos_aires/maipu_<tema>.png"
+    },
+    {
+     "id": "malvinas_argentinas",
+     "id_completo": "buenos_aires/malvinas_argentinas",
+     "nombre": "Malvinas Argentinas",
+     "archivo": "buenos_aires/amenazas_malvinas_argentinas.json",
+     "graficos": "graficos/buenos_aires/malvinas_argentinas_<tema>.png"
+    },
+    {
+     "id": "mar_chiquita",
+     "id_completo": "buenos_aires/mar_chiquita",
+     "nombre": "Mar Chiquita",
+     "archivo": "buenos_aires/amenazas_mar_chiquita.json",
+     "graficos": "graficos/buenos_aires/mar_chiquita_<tema>.png"
+    },
+    {
+     "id": "marcos_paz",
+     "id_completo": "buenos_aires/marcos_paz",
+     "nombre": "Marcos Paz",
+     "archivo": "buenos_aires/amenazas_marcos_paz.json",
+     "graficos": "graficos/buenos_aires/marcos_paz_<tema>.png"
+    },
+    {
+     "id": "mercedes",
+     "id_completo": "buenos_aires/mercedes",
+     "nombre": "Mercedes",
+     "archivo": "buenos_aires/amenazas_mercedes.json",
+     "graficos": "graficos/buenos_aires/mercedes_<tema>.png"
+    },
+    {
+     "id": "merlo",
+     "id_completo": "buenos_aires/merlo",
+     "nombre": "Merlo",
+     "archivo": "buenos_aires/amenazas_merlo.json",
+     "graficos": "graficos/buenos_aires/merlo_<tema>.png"
+    },
+    {
+     "id": "monte",
+     "id_completo": "buenos_aires/monte",
+     "nombre": "Monte",
+     "archivo": "buenos_aires/amenazas_monte.json",
+     "graficos": "graficos/buenos_aires/monte_<tema>.png"
+    },
+    {
+     "id": "monte_hermoso",
+     "id_completo": "buenos_aires/monte_hermoso",
+     "nombre": "Monte Hermoso",
+     "archivo": "buenos_aires/amenazas_monte_hermoso.json",
+     "graficos": "graficos/buenos_aires/monte_hermoso_<tema>.png"
+    },
+    {
+     "id": "moreno",
+     "id_completo": "buenos_aires/moreno",
+     "nombre": "Moreno",
+     "archivo": "buenos_aires/amenazas_moreno.json",
+     "graficos": "graficos/buenos_aires/moreno_<tema>.png"
+    },
+    {
+     "id": "moron",
+     "id_completo": "buenos_aires/moron",
+     "nombre": "Morón",
+     "archivo": "buenos_aires/amenazas_moron.json",
+     "graficos": "graficos/buenos_aires/moron_<tema>.png"
+    },
+    {
+     "id": "navarro",
+     "id_completo": "buenos_aires/navarro",
+     "nombre": "Navarro",
+     "archivo": "buenos_aires/amenazas_navarro.json",
+     "graficos": "graficos/buenos_aires/navarro_<tema>.png"
+    },
+    {
+     "id": "necochea",
+     "id_completo": "buenos_aires/necochea",
+     "nombre": "Necochea",
+     "archivo": "buenos_aires/amenazas_necochea.json",
+     "graficos": "graficos/buenos_aires/necochea_<tema>.png"
+    },
+    {
+     "id": "olavarria",
+     "id_completo": "buenos_aires/olavarria",
+     "nombre": "Olavarría",
+     "archivo": "buenos_aires/amenazas_olavarria.json",
+     "graficos": "graficos/buenos_aires/olavarria_<tema>.png"
+    },
+    {
+     "id": "patagones",
+     "id_completo": "buenos_aires/patagones",
+     "nombre": "Patagones",
+     "archivo": "buenos_aires/amenazas_patagones.json",
+     "graficos": "graficos/buenos_aires/patagones_<tema>.png"
+    },
+    {
+     "id": "pehuajo",
+     "id_completo": "buenos_aires/pehuajo",
+     "nombre": "Pehuajó",
+     "archivo": "buenos_aires/amenazas_pehuajo.json",
+     "graficos": "graficos/buenos_aires/pehuajo_<tema>.png"
+    },
+    {
+     "id": "pellegrini",
+     "id_completo": "buenos_aires/pellegrini",
+     "nombre": "Pellegrini",
+     "archivo": "buenos_aires/amenazas_pellegrini.json",
+     "graficos": "graficos/buenos_aires/pellegrini_<tema>.png"
+    },
+    {
+     "id": "pergamino",
+     "id_completo": "buenos_aires/pergamino",
+     "nombre": "Pergamino",
+     "archivo": "buenos_aires/amenazas_pergamino.json",
+     "graficos": "graficos/buenos_aires/pergamino_<tema>.png"
+    },
+    {
+     "id": "pila",
+     "id_completo": "buenos_aires/pila",
+     "nombre": "Pila",
+     "archivo": "buenos_aires/amenazas_pila.json",
+     "graficos": "graficos/buenos_aires/pila_<tema>.png"
+    },
+    {
+     "id": "pilar",
+     "id_completo": "buenos_aires/pilar",
+     "nombre": "Pilar",
+     "archivo": "buenos_aires/amenazas_pilar.json",
+     "graficos": "graficos/buenos_aires/pilar_<tema>.png"
+    },
+    {
+     "id": "pinamar",
+     "id_completo": "buenos_aires/pinamar",
+     "nombre": "Pinamar",
+     "archivo": "buenos_aires/amenazas_pinamar.json",
+     "graficos": "graficos/buenos_aires/pinamar_<tema>.png"
+    },
+    {
+     "id": "presidente_peron",
+     "id_completo": "buenos_aires/presidente_peron",
+     "nombre": "Presidente Perón",
+     "archivo": "buenos_aires/amenazas_presidente_peron.json",
+     "graficos": "graficos/buenos_aires/presidente_peron_<tema>.png"
+    },
+    {
+     "id": "punta_indio",
+     "id_completo": "buenos_aires/punta_indio",
+     "nombre": "Punta Indio",
+     "archivo": "buenos_aires/amenazas_punta_indio.json",
+     "graficos": "graficos/buenos_aires/punta_indio_<tema>.png"
+    },
+    {
+     "id": "puan",
+     "id_completo": "buenos_aires/puan",
+     "nombre": "Puán",
+     "archivo": "buenos_aires/amenazas_puan.json",
+     "graficos": "graficos/buenos_aires/puan_<tema>.png"
+    },
+    {
+     "id": "quilmes",
+     "id_completo": "buenos_aires/quilmes",
+     "nombre": "Quilmes",
+     "archivo": "buenos_aires/amenazas_quilmes.json",
+     "graficos": "graficos/buenos_aires/quilmes_<tema>.png"
+    },
+    {
+     "id": "ramallo",
+     "id_completo": "buenos_aires/ramallo",
+     "nombre": "Ramallo",
+     "archivo": "buenos_aires/amenazas_ramallo.json",
+     "graficos": "graficos/buenos_aires/ramallo_<tema>.png"
+    },
+    {
+     "id": "rauch",
+     "id_completo": "buenos_aires/rauch",
+     "nombre": "Rauch",
+     "archivo": "buenos_aires/amenazas_rauch.json",
+     "graficos": "graficos/buenos_aires/rauch_<tema>.png"
+    },
+    {
+     "id": "rivadavia",
+     "id_completo": "buenos_aires/rivadavia",
+     "nombre": "Rivadavia",
+     "archivo": "buenos_aires/amenazas_rivadavia.json",
+     "graficos": "graficos/buenos_aires/rivadavia_<tema>.png"
+    },
+    {
+     "id": "rojas",
+     "id_completo": "buenos_aires/rojas",
+     "nombre": "Rojas",
+     "archivo": "buenos_aires/amenazas_rojas.json",
+     "graficos": "graficos/buenos_aires/rojas_<tema>.png"
+    },
+    {
+     "id": "roque_perez",
+     "id_completo": "buenos_aires/roque_perez",
+     "nombre": "Roque Pérez",
+     "archivo": "buenos_aires/amenazas_roque_perez.json",
+     "graficos": "graficos/buenos_aires/roque_perez_<tema>.png"
+    },
+    {
+     "id": "saavedra",
+     "id_completo": "buenos_aires/saavedra",
+     "nombre": "Saavedra",
+     "archivo": "buenos_aires/amenazas_saavedra.json",
+     "graficos": "graficos/buenos_aires/saavedra_<tema>.png"
+    },
+    {
+     "id": "saladillo",
+     "id_completo": "buenos_aires/saladillo",
+     "nombre": "Saladillo",
+     "archivo": "buenos_aires/amenazas_saladillo.json",
+     "graficos": "graficos/buenos_aires/saladillo_<tema>.png"
+    },
+    {
+     "id": "salliquelo",
+     "id_completo": "buenos_aires/salliquelo",
+     "nombre": "Salliqueló",
+     "archivo": "buenos_aires/amenazas_salliquelo.json",
+     "graficos": "graficos/buenos_aires/salliquelo_<tema>.png"
+    },
+    {
+     "id": "salto",
+     "id_completo": "buenos_aires/salto",
+     "nombre": "Salto",
+     "archivo": "buenos_aires/amenazas_salto.json",
+     "graficos": "graficos/buenos_aires/salto_<tema>.png"
+    },
+    {
+     "id": "san_andres_de_giles",
+     "id_completo": "buenos_aires/san_andres_de_giles",
+     "nombre": "San Andrés de Giles",
+     "archivo": "buenos_aires/amenazas_san_andres_de_giles.json",
+     "graficos": "graficos/buenos_aires/san_andres_de_giles_<tema>.png"
+    },
+    {
+     "id": "san_antonio_de_areco",
+     "id_completo": "buenos_aires/san_antonio_de_areco",
+     "nombre": "San Antonio de Areco",
+     "archivo": "buenos_aires/amenazas_san_antonio_de_areco.json",
+     "graficos": "graficos/buenos_aires/san_antonio_de_areco_<tema>.png"
+    },
+    {
+     "id": "san_cayetano",
+     "id_completo": "buenos_aires/san_cayetano",
+     "nombre": "San Cayetano",
+     "archivo": "buenos_aires/amenazas_san_cayetano.json",
+     "graficos": "graficos/buenos_aires/san_cayetano_<tema>.png"
+    },
+    {
+     "id": "san_fernando",
+     "id_completo": "buenos_aires/san_fernando",
+     "nombre": "San Fernando",
+     "archivo": "buenos_aires/amenazas_san_fernando.json",
+     "graficos": "graficos/buenos_aires/san_fernando_<tema>.png"
+    },
+    {
+     "id": "san_isidro",
+     "id_completo": "buenos_aires/san_isidro",
+     "nombre": "San Isidro",
+     "archivo": "buenos_aires/amenazas_san_isidro.json",
+     "graficos": "graficos/buenos_aires/san_isidro_<tema>.png"
+    },
+    {
+     "id": "san_miguel",
+     "id_completo": "buenos_aires/san_miguel",
+     "nombre": "San Miguel",
+     "archivo": "buenos_aires/amenazas_san_miguel.json",
+     "graficos": "graficos/buenos_aires/san_miguel_<tema>.png"
+    },
+    {
+     "id": "san_nicolas",
+     "id_completo": "buenos_aires/san_nicolas",
+     "nombre": "San Nicolás",
+     "archivo": "buenos_aires/amenazas_san_nicolas.json",
+     "graficos": "graficos/buenos_aires/san_nicolas_<tema>.png"
+    },
+    {
+     "id": "san_pedro",
+     "id_completo": "buenos_aires/san_pedro",
+     "nombre": "San Pedro",
+     "archivo": "buenos_aires/amenazas_san_pedro.json",
+     "graficos": "graficos/buenos_aires/san_pedro_<tema>.png"
+    },
+    {
+     "id": "san_vicente",
+     "id_completo": "buenos_aires/san_vicente",
+     "nombre": "San Vicente",
+     "archivo": "buenos_aires/amenazas_san_vicente.json",
+     "graficos": "graficos/buenos_aires/san_vicente_<tema>.png"
+    },
+    {
+     "id": "suipacha",
+     "id_completo": "buenos_aires/suipacha",
+     "nombre": "Suipacha",
+     "archivo": "buenos_aires/amenazas_suipacha.json",
+     "graficos": "graficos/buenos_aires/suipacha_<tema>.png"
+    },
+    {
+     "id": "tandil",
+     "id_completo": "buenos_aires/tandil",
+     "nombre": "Tandil",
+     "archivo": "buenos_aires/amenazas_tandil.json",
+     "graficos": "graficos/buenos_aires/tandil_<tema>.png"
+    },
+    {
+     "id": "tapalque",
+     "id_completo": "buenos_aires/tapalque",
+     "nombre": "Tapalqué",
+     "archivo": "buenos_aires/amenazas_tapalque.json",
+     "graficos": "graficos/buenos_aires/tapalque_<tema>.png"
+    },
+    {
+     "id": "tigre",
+     "id_completo": "buenos_aires/tigre",
+     "nombre": "Tigre",
+     "archivo": "buenos_aires/amenazas_tigre.json",
+     "graficos": "graficos/buenos_aires/tigre_<tema>.png"
+    },
+    {
+     "id": "tordillo",
+     "id_completo": "buenos_aires/tordillo",
+     "nombre": "Tordillo",
+     "archivo": "buenos_aires/amenazas_tordillo.json",
+     "graficos": "graficos/buenos_aires/tordillo_<tema>.png"
+    },
+    {
+     "id": "tornquist",
+     "id_completo": "buenos_aires/tornquist",
+     "nombre": "Tornquist",
+     "archivo": "buenos_aires/amenazas_tornquist.json",
+     "graficos": "graficos/buenos_aires/tornquist_<tema>.png"
+    },
+    {
+     "id": "trenque_lauquen",
+     "id_completo": "buenos_aires/trenque_lauquen",
+     "nombre": "Trenque Lauquen",
+     "archivo": "buenos_aires/amenazas_trenque_lauquen.json",
+     "graficos": "graficos/buenos_aires/trenque_lauquen_<tema>.png"
+    },
+    {
+     "id": "tres_arroyos",
+     "id_completo": "buenos_aires/tres_arroyos",
+     "nombre": "Tres Arroyos",
+     "archivo": "buenos_aires/amenazas_tres_arroyos.json",
+     "graficos": "graficos/buenos_aires/tres_arroyos_<tema>.png"
+    },
+    {
+     "id": "tres_lomas",
+     "id_completo": "buenos_aires/tres_lomas",
+     "nombre": "Tres Lomas",
+     "archivo": "buenos_aires/amenazas_tres_lomas.json",
+     "graficos": "graficos/buenos_aires/tres_lomas_<tema>.png"
+    },
+    {
+     "id": "tres_de_febrero",
+     "id_completo": "buenos_aires/tres_de_febrero",
+     "nombre": "Tres de Febrero",
+     "archivo": "buenos_aires/amenazas_tres_de_febrero.json",
+     "graficos": "graficos/buenos_aires/tres_de_febrero_<tema>.png"
+    },
+    {
+     "id": "vicente_lopez",
+     "id_completo": "buenos_aires/vicente_lopez",
+     "nombre": "Vicente López",
+     "archivo": "buenos_aires/amenazas_vicente_lopez.json",
+     "graficos": "graficos/buenos_aires/vicente_lopez_<tema>.png"
+    },
+    {
+     "id": "villa_gesell",
+     "id_completo": "buenos_aires/villa_gesell",
+     "nombre": "Villa Gesell",
+     "archivo": "buenos_aires/amenazas_villa_gesell.json",
+     "graficos": "graficos/buenos_aires/villa_gesell_<tema>.png"
+    },
+    {
+     "id": "villarino",
+     "id_completo": "buenos_aires/villarino",
+     "nombre": "Villarino",
+     "archivo": "buenos_aires/amenazas_villarino.json",
+     "graficos": "graficos/buenos_aires/villarino_<tema>.png"
+    },
+    {
+     "id": "zarate",
+     "id_completo": "buenos_aires/zarate",
+     "nombre": "Zárate",
+     "archivo": "buenos_aires/amenazas_zarate.json",
+     "graficos": "graficos/buenos_aires/zarate_<tema>.png"
+    }
+   ]
+  },
+  {
+   "id": "santa_fe",
+   "nombre": "Santa Fe",
+   "unidad": "departamento",
+   "n": 19,
+   "nota": "Datos v0.6 (corrección con estaciones INTA de la región, clases relativas a toda la región pampeana).",
+   "departamentos": [
+    {
+     "id": "9_de_julio",
+     "id_completo": "santa_fe/9_de_julio",
+     "nombre": "9 de Julio",
+     "archivo": "santa_fe/amenazas_9_de_julio.json",
+     "graficos": "graficos/santa_fe/9_de_julio_<tema>.png"
+    },
+    {
+     "id": "belgrano",
+     "id_completo": "santa_fe/belgrano",
+     "nombre": "Belgrano",
+     "archivo": "santa_fe/amenazas_belgrano.json",
+     "graficos": "graficos/santa_fe/belgrano_<tema>.png"
+    },
+    {
+     "id": "caseros",
+     "id_completo": "santa_fe/caseros",
+     "nombre": "Caseros",
+     "archivo": "santa_fe/amenazas_caseros.json",
+     "graficos": "graficos/santa_fe/caseros_<tema>.png"
+    },
+    {
+     "id": "castellanos",
+     "id_completo": "santa_fe/castellanos",
+     "nombre": "Castellanos",
+     "archivo": "santa_fe/amenazas_castellanos.json",
+     "graficos": "graficos/santa_fe/castellanos_<tema>.png"
+    },
+    {
+     "id": "constitucion",
+     "id_completo": "santa_fe/constitucion",
+     "nombre": "Constitución",
+     "archivo": "santa_fe/amenazas_constitucion.json",
+     "graficos": "graficos/santa_fe/constitucion_<tema>.png"
+    },
+    {
+     "id": "garay",
+     "id_completo": "santa_fe/garay",
+     "nombre": "Garay",
+     "archivo": "santa_fe/amenazas_garay.json",
+     "graficos": "graficos/santa_fe/garay_<tema>.png"
+    },
+    {
+     "id": "general_lopez",
+     "id_completo": "santa_fe/general_lopez",
+     "nombre": "General López",
+     "archivo": "santa_fe/amenazas_general_lopez.json",
+     "graficos": "graficos/santa_fe/general_lopez_<tema>.png"
+    },
+    {
+     "id": "general_obligado",
+     "id_completo": "santa_fe/general_obligado",
+     "nombre": "General Obligado",
+     "archivo": "santa_fe/amenazas_general_obligado.json",
+     "graficos": "graficos/santa_fe/general_obligado_<tema>.png"
+    },
+    {
+     "id": "iriondo",
+     "id_completo": "santa_fe/iriondo",
+     "nombre": "Iriondo",
+     "archivo": "santa_fe/amenazas_iriondo.json",
+     "graficos": "graficos/santa_fe/iriondo_<tema>.png"
+    },
+    {
+     "id": "la_capital",
+     "id_completo": "santa_fe/la_capital",
+     "nombre": "La Capital",
+     "archivo": "santa_fe/amenazas_la_capital.json",
+     "graficos": "graficos/santa_fe/la_capital_<tema>.png"
+    },
+    {
+     "id": "las_colonias",
+     "id_completo": "santa_fe/las_colonias",
+     "nombre": "Las Colonias",
+     "archivo": "santa_fe/amenazas_las_colonias.json",
+     "graficos": "graficos/santa_fe/las_colonias_<tema>.png"
+    },
+    {
+     "id": "rosario",
+     "id_completo": "santa_fe/rosario",
+     "nombre": "Rosario",
+     "archivo": "santa_fe/amenazas_rosario.json",
+     "graficos": "graficos/santa_fe/rosario_<tema>.png"
+    },
+    {
+     "id": "san_cristobal",
+     "id_completo": "santa_fe/san_cristobal",
+     "nombre": "San Cristóbal",
+     "archivo": "santa_fe/amenazas_san_cristobal.json",
+     "graficos": "graficos/santa_fe/san_cristobal_<tema>.png"
+    },
+    {
+     "id": "san_javier",
+     "id_completo": "santa_fe/san_javier",
+     "nombre": "San Javier",
+     "archivo": "santa_fe/amenazas_san_javier.json",
+     "graficos": "graficos/santa_fe/san_javier_<tema>.png"
+    },
+    {
+     "id": "san_jeronimo",
+     "id_completo": "santa_fe/san_jeronimo",
+     "nombre": "San Jerónimo",
+     "archivo": "santa_fe/amenazas_san_jeronimo.json",
+     "graficos": "graficos/santa_fe/san_jeronimo_<tema>.png"
+    },
+    {
+     "id": "san_justo",
+     "id_completo": "santa_fe/san_justo",
+     "nombre": "San Justo",
+     "archivo": "santa_fe/amenazas_san_justo.json",
+     "graficos": "graficos/santa_fe/san_justo_<tema>.png"
+    },
+    {
+     "id": "san_lorenzo",
+     "id_completo": "santa_fe/san_lorenzo",
+     "nombre": "San Lorenzo",
+     "archivo": "santa_fe/amenazas_san_lorenzo.json",
+     "graficos": "graficos/santa_fe/san_lorenzo_<tema>.png"
+    },
+    {
+     "id": "san_martin",
+     "id_completo": "santa_fe/san_martin",
+     "nombre": "San Martín",
+     "archivo": "santa_fe/amenazas_san_martin.json",
+     "graficos": "graficos/santa_fe/san_martin_<tema>.png"
+    },
+    {
+     "id": "vera",
+     "id_completo": "santa_fe/vera",
+     "nombre": "Vera",
+     "archivo": "santa_fe/amenazas_vera.json",
+     "graficos": "graficos/santa_fe/vera_<tema>.png"
+    }
+   ]
+  },
+  {
+   "id": "entre_rios",
+   "nombre": "Entre Ríos",
+   "unidad": "departamento",
+   "n": 17,
+   "nota": "Datos v0.6 (corrección con estaciones INTA de la región, clases relativas a toda la región pampeana).",
+   "departamentos": [
+    {
+     "id": "colon",
+     "id_completo": "entre_rios/colon",
+     "nombre": "Colón",
+     "archivo": "entre_rios/amenazas_colon.json",
+     "graficos": "graficos/entre_rios/colon_<tema>.png"
+    },
+    {
+     "id": "concordia",
+     "id_completo": "entre_rios/concordia",
+     "nombre": "Concordia",
+     "archivo": "entre_rios/amenazas_concordia.json",
+     "graficos": "graficos/entre_rios/concordia_<tema>.png"
+    },
+    {
+     "id": "diamante",
+     "id_completo": "entre_rios/diamante",
+     "nombre": "Diamante",
+     "archivo": "entre_rios/amenazas_diamante.json",
+     "graficos": "graficos/entre_rios/diamante_<tema>.png"
+    },
+    {
+     "id": "federacion",
+     "id_completo": "entre_rios/federacion",
+     "nombre": "Federación",
+     "archivo": "entre_rios/amenazas_federacion.json",
+     "graficos": "graficos/entre_rios/federacion_<tema>.png"
+    },
+    {
+     "id": "federal",
+     "id_completo": "entre_rios/federal",
+     "nombre": "Federal",
+     "archivo": "entre_rios/amenazas_federal.json",
+     "graficos": "graficos/entre_rios/federal_<tema>.png"
+    },
+    {
+     "id": "feliciano",
+     "id_completo": "entre_rios/feliciano",
+     "nombre": "Feliciano",
+     "archivo": "entre_rios/amenazas_feliciano.json",
+     "graficos": "graficos/entre_rios/feliciano_<tema>.png"
+    },
+    {
+     "id": "gualeguay",
+     "id_completo": "entre_rios/gualeguay",
+     "nombre": "Gualeguay",
+     "archivo": "entre_rios/amenazas_gualeguay.json",
+     "graficos": "graficos/entre_rios/gualeguay_<tema>.png"
+    },
+    {
+     "id": "gualeguaychu",
+     "id_completo": "entre_rios/gualeguaychu",
+     "nombre": "Gualeguaychú",
+     "archivo": "entre_rios/amenazas_gualeguaychu.json",
+     "graficos": "graficos/entre_rios/gualeguaychu_<tema>.png"
+    },
+    {
+     "id": "islas_del_ibicuy",
+     "id_completo": "entre_rios/islas_del_ibicuy",
+     "nombre": "Islas del Ibicuy",
+     "archivo": "entre_rios/amenazas_islas_del_ibicuy.json",
+     "graficos": "graficos/entre_rios/islas_del_ibicuy_<tema>.png"
+    },
+    {
+     "id": "la_paz",
+     "id_completo": "entre_rios/la_paz",
+     "nombre": "La Paz",
+     "archivo": "entre_rios/amenazas_la_paz.json",
+     "graficos": "graficos/entre_rios/la_paz_<tema>.png"
+    },
+    {
+     "id": "nogoya",
+     "id_completo": "entre_rios/nogoya",
+     "nombre": "Nogoyá",
+     "archivo": "entre_rios/amenazas_nogoya.json",
+     "graficos": "graficos/entre_rios/nogoya_<tema>.png"
+    },
+    {
+     "id": "parana",
+     "id_completo": "entre_rios/parana",
+     "nombre": "Paraná",
+     "archivo": "entre_rios/amenazas_parana.json",
+     "graficos": "graficos/entre_rios/parana_<tema>.png"
+    },
+    {
+     "id": "san_salvador",
+     "id_completo": "entre_rios/san_salvador",
+     "nombre": "San Salvador",
+     "archivo": "entre_rios/amenazas_san_salvador.json",
+     "graficos": "graficos/entre_rios/san_salvador_<tema>.png"
+    },
+    {
+     "id": "tala",
+     "id_completo": "entre_rios/tala",
+     "nombre": "Tala",
+     "archivo": "entre_rios/amenazas_tala.json",
+     "graficos": "graficos/entre_rios/tala_<tema>.png"
+    },
+    {
+     "id": "uruguay",
+     "id_completo": "entre_rios/uruguay",
+     "nombre": "Uruguay",
+     "archivo": "entre_rios/amenazas_uruguay.json",
+     "graficos": "graficos/entre_rios/uruguay_<tema>.png"
+    },
+    {
+     "id": "victoria",
+     "id_completo": "entre_rios/victoria",
+     "nombre": "Victoria",
+     "archivo": "entre_rios/amenazas_victoria.json",
+     "graficos": "graficos/entre_rios/victoria_<tema>.png"
+    },
+    {
+     "id": "villaguay",
+     "id_completo": "entre_rios/villaguay",
+     "nombre": "Villaguay",
+     "archivo": "entre_rios/amenazas_villaguay.json",
+     "graficos": "graficos/entre_rios/villaguay_<tema>.png"
+    }
+   ]
+  },
+  {
+   "id": "la_pampa",
+   "nombre": "La Pampa",
+   "unidad": "departamento",
+   "n": 22,
+   "nota": "Datos v0.6 (corrección con estaciones INTA de la región, clases relativas a toda la región pampeana).",
+   "departamentos": [
+    {
+     "id": "atreuco",
+     "id_completo": "la_pampa/atreuco",
+     "nombre": "Atreucó",
+     "archivo": "la_pampa/amenazas_atreuco.json",
+     "graficos": "graficos/la_pampa/atreuco_<tema>.png"
+    },
+    {
+     "id": "caleu_caleu",
+     "id_completo": "la_pampa/caleu_caleu",
+     "nombre": "Caleu Caleu",
+     "archivo": "la_pampa/amenazas_caleu_caleu.json",
+     "graficos": "graficos/la_pampa/caleu_caleu_<tema>.png"
+    },
+    {
+     "id": "capital",
+     "id_completo": "la_pampa/capital",
+     "nombre": "Capital",
+     "archivo": "la_pampa/amenazas_capital.json",
+     "graficos": "graficos/la_pampa/capital_<tema>.png"
+    },
+    {
+     "id": "catrilo",
+     "id_completo": "la_pampa/catrilo",
+     "nombre": "Catriló",
+     "archivo": "la_pampa/amenazas_catrilo.json",
+     "graficos": "graficos/la_pampa/catrilo_<tema>.png"
+    },
+    {
+     "id": "chalileo",
+     "id_completo": "la_pampa/chalileo",
+     "nombre": "Chalileo",
+     "archivo": "la_pampa/amenazas_chalileo.json",
+     "graficos": "graficos/la_pampa/chalileo_<tema>.png"
+    },
+    {
+     "id": "chapaleufu",
+     "id_completo": "la_pampa/chapaleufu",
+     "nombre": "Chapaleufú",
+     "archivo": "la_pampa/amenazas_chapaleufu.json",
+     "graficos": "graficos/la_pampa/chapaleufu_<tema>.png"
+    },
+    {
+     "id": "chical_co",
+     "id_completo": "la_pampa/chical_co",
+     "nombre": "Chical Co",
+     "archivo": "la_pampa/amenazas_chical_co.json",
+     "graficos": "graficos/la_pampa/chical_co_<tema>.png"
+    },
+    {
+     "id": "conhelo",
+     "id_completo": "la_pampa/conhelo",
+     "nombre": "Conhelo",
+     "archivo": "la_pampa/amenazas_conhelo.json",
+     "graficos": "graficos/la_pampa/conhelo_<tema>.png"
+    },
+    {
+     "id": "curaco",
+     "id_completo": "la_pampa/curaco",
+     "nombre": "Curacó",
+     "archivo": "la_pampa/amenazas_curaco.json",
+     "graficos": "graficos/la_pampa/curaco_<tema>.png"
+    },
+    {
+     "id": "guatrache",
+     "id_completo": "la_pampa/guatrache",
+     "nombre": "Guatraché",
+     "archivo": "la_pampa/amenazas_guatrache.json",
+     "graficos": "graficos/la_pampa/guatrache_<tema>.png"
+    },
+    {
+     "id": "hucal",
+     "id_completo": "la_pampa/hucal",
+     "nombre": "Hucal",
+     "archivo": "la_pampa/amenazas_hucal.json",
+     "graficos": "graficos/la_pampa/hucal_<tema>.png"
+    },
+    {
+     "id": "lihuel_calel",
+     "id_completo": "la_pampa/lihuel_calel",
+     "nombre": "Lihuel Calel",
+     "archivo": "la_pampa/amenazas_lihuel_calel.json",
+     "graficos": "graficos/la_pampa/lihuel_calel_<tema>.png"
+    },
+    {
+     "id": "limay_mahuida",
+     "id_completo": "la_pampa/limay_mahuida",
+     "nombre": "Limay Mahuida",
+     "archivo": "la_pampa/amenazas_limay_mahuida.json",
+     "graficos": "graficos/la_pampa/limay_mahuida_<tema>.png"
+    },
+    {
+     "id": "loventue",
+     "id_completo": "la_pampa/loventue",
+     "nombre": "Loventué",
+     "archivo": "la_pampa/amenazas_loventue.json",
+     "graficos": "graficos/la_pampa/loventue_<tema>.png"
+    },
+    {
+     "id": "maraco",
+     "id_completo": "la_pampa/maraco",
+     "nombre": "Maracó",
+     "archivo": "la_pampa/amenazas_maraco.json",
+     "graficos": "graficos/la_pampa/maraco_<tema>.png"
+    },
+    {
+     "id": "puelen",
+     "id_completo": "la_pampa/puelen",
+     "nombre": "Puelén",
+     "archivo": "la_pampa/amenazas_puelen.json",
+     "graficos": "graficos/la_pampa/puelen_<tema>.png"
+    },
+    {
+     "id": "quemu_quemu",
+     "id_completo": "la_pampa/quemu_quemu",
+     "nombre": "Quemú Quemú",
+     "archivo": "la_pampa/amenazas_quemu_quemu.json",
+     "graficos": "graficos/la_pampa/quemu_quemu_<tema>.png"
+    },
+    {
+     "id": "rancul",
+     "id_completo": "la_pampa/rancul",
+     "nombre": "Rancul",
+     "archivo": "la_pampa/amenazas_rancul.json",
+     "graficos": "graficos/la_pampa/rancul_<tema>.png"
+    },
+    {
+     "id": "realico",
+     "id_completo": "la_pampa/realico",
+     "nombre": "Realicó",
+     "archivo": "la_pampa/amenazas_realico.json",
+     "graficos": "graficos/la_pampa/realico_<tema>.png"
+    },
+    {
+     "id": "toay",
+     "id_completo": "la_pampa/toay",
+     "nombre": "Toay",
+     "archivo": "la_pampa/amenazas_toay.json",
+     "graficos": "graficos/la_pampa/toay_<tema>.png"
+    },
+    {
+     "id": "trenel",
+     "id_completo": "la_pampa/trenel",
+     "nombre": "Trenel",
+     "archivo": "la_pampa/amenazas_trenel.json",
+     "graficos": "graficos/la_pampa/trenel_<tema>.png"
+    },
+    {
+     "id": "utracan",
+     "id_completo": "la_pampa/utracan",
+     "nombre": "Utracán",
+     "archivo": "la_pampa/amenazas_utracan.json",
+     "graficos": "graficos/la_pampa/utracan_<tema>.png"
+    }
+   ]
+  }
+ ],
+ "temas_graficos": [
+  "temperatura",
+  "lluvia",
+  "heladas",
+  "olas_calor",
+  "frio_gdd",
+  "amenazas"
+ ],
+ "metodo_clases_region": "Para Buenos Aires, Santa Fe, Entre Ríos y La Pampa: quintiles del puntaje de cada amenaza sobre sus 193 departamentos y partidos más los 26 de Córdoba (recalculados con el mismo método) y los 7 períodos juntos. Las clases de Córdoba en sus archivos siguen siendo las de v0.5 (relativas a Córdoba)."
 }

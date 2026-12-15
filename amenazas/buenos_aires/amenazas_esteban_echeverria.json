@@ -1,0 +1,4341 @@
+{
+ "departamento": "Esteban Echeverría",
+ "provincia": "Buenos Aires",
+ "id": "esteban_echeverria",
+ "codigo": "06260",
+ "centroide": [
+  -34.831,
+  -58.477
+ ],
+ "celdas_0_25": 4,
+ "referencia": "1995-2014 (años impares)",
+ "modelos": [
+  "ACCESS-CM2",
+  "GFDL-ESM4",
+  "MPI-ESM1-2-HR",
+  "MRI-ESM2-0",
+  "NorESM2-MM"
+ ],
+ "escenarios": {
+  "ssp245": "intermedio",
+  "ssp585": "altas emisiones (pesimista)"
+ },
+ "horizontes": {
+  "corto": "2021-2040",
+  "medio": "2041-2060",
+  "largo": "2081-2100"
+ },
+ "amenazas": {
+  "sequia": {
+   "nombre": "Sequía y déficit hídrico",
+   "historico": "muy baja",
+   "ssp245_corto": "baja",
+   "ssp245_medio": "baja",
+   "ssp245_largo": "baja",
+   "ssp585_corto": "alta",
+   "ssp585_medio": "muy baja",
+   "ssp585_largo": "alta",
+   "indices_usados": [
+    "spei12_freq_seca",
+    "spei3_freq_seca",
+    "wb_djfm",
+    "cdd",
+    "freq_sequia_djfm"
+   ]
+  },
+  "calor": {
+   "nombre": "Calor extremo en floración",
+   "historico": "muy baja",
+   "ssp245_corto": "muy baja",
+   "ssp245_medio": "baja",
+   "ssp245_largo": "baja",
+   "ssp585_corto": "muy baja",
+   "ssp585_medio": "baja",
+   "ssp585_largo": "media"
+  },
+  "estres_termico_ganado": {
+   "nombre": "Estrés térmico animal",
+   "historico": "baja",
+   "ssp245_corto": "media",
+   "ssp245_medio": "media",
+   "ssp245_largo": "alta",
+   "ssp585_corto": "media",
+   "ssp585_medio": "alta",
+   "ssp585_largo": "muy alta"
+  },
+  "heladas": {
+   "nombre": "Heladas tardías y tempranas",
+   "historico": "baja",
+   "ssp245_corto": "baja",
+   "ssp245_medio": "baja",
+   "ssp245_largo": "baja",
+   "ssp585_corto": "baja",
+   "ssp585_medio": "baja",
+   "ssp585_largo": "baja"
+  },
+  "lluvias_intensas": {
+   "nombre": "Lluvias intensas",
+   "historico": "baja",
+   "ssp245_corto": "media",
+   "ssp245_medio": "media",
+   "ssp245_largo": "alta",
+   "ssp585_corto": "alta",
+   "ssp585_medio": "muy alta",
+   "ssp585_largo": "alta"
+  },
+  "exceso_hidrico": {
+   "nombre": "Exceso hídrico",
+   "historico": "muy alta",
+   "ssp245_corto": "baja",
+   "ssp245_medio": "alta",
+   "ssp245_largo": "muy alta",
+   "ssp585_corto": "muy alta",
+   "ssp585_medio": "baja",
+   "ssp585_largo": "baja",
+   "indices_usados": [
+    "spei12_freq_humeda",
+    "prcptot"
+   ]
+  }
+ },
+ "indices": {
+  "cdd": {
+   "nombre": "Máx. días secos consecutivos",
+   "historico": 22.6,
+   "ssp245_corto": {
+    "valor": 26.2,
+    "cambio": 3.04,
+    "rango_cambio": [
+     0.81,
+     5.57
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 23.3,
+    "cambio": 0.44,
+    "rango_cambio": [
+     -0.16,
+     1.54
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 21.8,
+    "cambio": -1.48,
+    "rango_cambio": [
+     -2.58,
+     2.81
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 21.5,
+    "cambio": -0.46,
+    "rango_cambio": [
+     -1.93,
+     2.53
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 23.5,
+    "cambio": 1.74,
+    "rango_cambio": [
+     -0.44,
+     5.45
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 25.1,
+    "cambio": 2.75,
+    "rango_cambio": [
+     0.95,
+     4.86
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "fd": {
+   "nombre": "Días con helada al año",
+   "historico": 9.78,
+   "ssp245_corto": {
+    "valor": 5.51,
+    "cambio": -2.81,
+    "rango_cambio": [
+     -5.0,
+     -2.35
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 5.28,
+    "cambio": -4.5,
+    "rango_cambio": [
+     -5.21,
+     -2.29
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 2.84,
+    "cambio": -6.25,
+    "rango_cambio": [
+     -7.59,
+     -5.48
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 5.46,
+    "cambio": -4.64,
+    "rango_cambio": [
+     -4.77,
+     -0.67
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 5.13,
+    "cambio": -4.85,
+    "rango_cambio": [
+     -5.1,
+     -3.35
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 1.17,
+    "cambio": -8.07,
+    "rango_cambio": [
+     -8.9,
+     -6.72
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "fd_late": {
+   "nombre": "Heladas después del 15/9 (días)",
+   "historico": 0.02,
+   "ssp245_corto": {
+    "valor": 0.0,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.23,
+     -0.01
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 0.0,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.26,
+     0.05
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 0.0,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.27,
+     0.06
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 0.0,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.2,
+     0.13
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 0.02,
+    "cambio": -0.0,
+    "rango_cambio": [
+     -0.19,
+     0.0
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 0.0,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.23,
+     -0.01
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "freq_sequia_djfm": {
+   "nombre": "Años con verano seco (%)",
+   "historico": 20.0,
+   "ssp245_corto": {
+    "valor": 50.0,
+    "cambio": 30.0,
+    "rango_cambio": [
+     11.2,
+     30.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 30.5,
+    "cambio": 10.5,
+    "rango_cambio": [
+     10.0,
+     20.0
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 29.8,
+    "cambio": 9.79,
+    "rango_cambio": [
+     -4.77,
+     29.2
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 29.5,
+    "cambio": 9.5,
+    "rango_cambio": [
+     0.12,
+     27.7
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 20.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -16.0,
+     11.6
+    ],
+    "modelos_de_acuerdo": "2/5"
+   },
+   "ssp585_largo": {
+    "valor": 27.9,
+    "cambio": 7.95,
+    "rango_cambio": [
+     -5.58,
+     44.8
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "freq_sequia_mani_fm": {
+   "nombre": "Maní: años con llenado seco (%)",
+   "historico": 20.0,
+   "ssp245_corto": {
+    "valor": 27.9,
+    "cambio": 7.95,
+    "rango_cambio": [
+     0.62,
+     29.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 30.0,
+    "cambio": 10.0,
+    "rango_cambio": [
+     -7.01,
+     26.0
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 30.0,
+    "cambio": 10.0,
+    "rango_cambio": [
+     -1.11,
+     20.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 30.0,
+    "cambio": 10.0,
+    "rango_cambio": [
+     5.23,
+     22.0
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 19.8,
+    "cambio": -0.21,
+    "rango_cambio": [
+     -16.0,
+     18.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 29.5,
+    "cambio": 9.5,
+    "rango_cambio": [
+     -7.81,
+     21.9
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "freq_siembra_seca_mani": {
+   "nombre": "Maní: años con siembra seca (%)",
+   "historico": 20.0,
+   "ssp245_corto": {
+    "valor": 10.5,
+    "cambio": -9.5,
+    "rango_cambio": [
+     -10.0,
+     10.1
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 20.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -16.0,
+     6.62
+    ],
+    "modelos_de_acuerdo": "2/5"
+   },
+   "ssp245_largo": {
+    "valor": 20.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -14.4,
+     34.7
+    ],
+    "modelos_de_acuerdo": "2/5"
+   },
+   "ssp585_corto": {
+    "valor": 10.0,
+    "cambio": -10.0,
+    "rango_cambio": [
+     -20.0,
+     2.62
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 10.0,
+    "cambio": -10.0,
+    "rango_cambio": [
+     -19.8,
+     25.6
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 20.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -10.0,
+     8.63
+    ],
+    "modelos_de_acuerdo": "2/5"
+   }
+  },
+  "frost_before_apr20": {
+   "nombre": "Años con helada antes del 20/4 (%)",
+   "historico": 0.0,
+   "ssp245_corto": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -5.88,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp245_medio": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -5.88,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp245_largo": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -4.95,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_corto": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -5.88,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_medio": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -5.88,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_largo": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -5.88,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   }
+  },
+  "gdd10": {
+   "nombre": "Grados-día base 10 °C",
+   "historico": 2617.5,
+   "ssp245_corto": {
+    "valor": 2833.1,
+    "cambio": 233.6,
+    "rango_cambio": [
+     154.0,
+     244.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 2936.9,
+    "cambio": 331.4,
+    "rango_cambio": [
+     298.2,
+     402.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 3140.4,
+    "cambio": 505.9,
+    "rango_cambio": [
+     439.8,
+     541.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 2828.7,
+    "cambio": 205.8,
+    "rango_cambio": [
+     178.9,
+     279.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 2991.7,
+    "cambio": 403.4,
+    "rango_cambio": [
+     371.3,
+     448.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 3664.0,
+    "cambio": 1043.5,
+    "rango_cambio": [
+     889.2,
+     1217.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "mani_cdd_dj": {
+   "nombre": "Maní: máx. días secos en dic-ene",
+   "historico": 10.0,
+   "ssp245_corto": {
+    "valor": 12.3,
+    "cambio": 0.71,
+    "rango_cambio": [
+     -2.1,
+     3.23
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 10.0,
+    "cambio": -0.2,
+    "rango_cambio": [
+     -3.52,
+     2.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 10.0,
+    "cambio": -0.2,
+    "rango_cambio": [
+     -2.76,
+     0.49
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 10.5,
+    "cambio": -0.1,
+    "rango_cambio": [
+     -1.01,
+     0.68
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 10.0,
+    "cambio": -0.09,
+    "rango_cambio": [
+     -3.08,
+     0.88
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 10.4,
+    "cambio": -0.46,
+    "rango_cambio": [
+     -1.43,
+     0.81
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "mani_frost_oct": {
+   "nombre": "Maní: heladas después del 1/10 (días)",
+   "historico": 0.0,
+   "ssp245_corto": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.0,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp245_medio": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.06,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp245_largo": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.06,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_corto": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.06,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_medio": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.06,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   },
+   "ssp585_largo": {
+    "valor": 0.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -0.06,
+     0.0
+    ],
+    "modelos_de_acuerdo": "1/5"
+   }
+  },
+  "mani_p10_am": {
+   "nombre": "Maní: días con lluvia > 10 mm en abr-may",
+   "historico": 5.55,
+   "ssp245_corto": {
+    "valor": 6.73,
+    "cambio": 1.39,
+    "rango_cambio": [
+     -1.11,
+     2.13
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 6.24,
+    "cambio": 0.9,
+    "rango_cambio": [
+     -1.03,
+     1.62
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 6.5,
+    "cambio": 0.5,
+    "rango_cambio": [
+     -0.67,
+     1.26
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 6.17,
+    "cambio": 1.07,
+    "rango_cambio": [
+     -1.7,
+     2.07
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 5.16,
+    "cambio": 0.06,
+    "rango_cambio": [
+     -1.08,
+     0.35
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 5.71,
+    "cambio": 0.16,
+    "rango_cambio": [
+     -2.1,
+     2.09
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "mani_p_on": {
+   "nombre": "Maní: lluvia oct-nov en siembra (mm)",
+   "historico": 178.2,
+   "ssp245_corto": {
+    "valor": 195.9,
+    "cambio": 21.1,
+    "rango_cambio": [
+     -15.5,
+     43.1
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 194.5,
+    "cambio": 25.4,
+    "rango_cambio": [
+     -0.44,
+     30.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 170.3,
+    "cambio": -23.2,
+    "rango_cambio": [
+     -27.0,
+     13.7
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 191.1,
+    "cambio": 12.8,
+    "rango_cambio": [
+     -9.49,
+     42.4
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 182.6,
+    "cambio": 12.7,
+    "rango_cambio": [
+     -35.7,
+     42.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 182.2,
+    "cambio": 23.2,
+    "rango_cambio": [
+     -10.3,
+     28.5
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "mani_tx35_dj": {
+   "nombre": "Maní: días > 35 °C en dic-ene (floración)",
+   "historico": 3.1,
+   "ssp245_corto": {
+    "valor": 5.53,
+    "cambio": 1.94,
+    "rango_cambio": [
+     1.16,
+     2.57
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 6.57,
+    "cambio": 3.45,
+    "rango_cambio": [
+     2.79,
+     4.13
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 6.6,
+    "cambio": 3.53,
+    "rango_cambio": [
+     2.87,
+     4.66
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 5.04,
+    "cambio": 1.94,
+    "rango_cambio": [
+     1.4,
+     3.32
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 6.43,
+    "cambio": 2.97,
+    "rango_cambio": [
+     2.48,
+     5.76
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 13.1,
+    "cambio": 9.65,
+    "rango_cambio": [
+     8.84,
+     17.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "mani_wb_fm": {
+   "nombre": "Maní: balance P − ETP feb-mar (mm)",
+   "historico": -21.1,
+   "ssp245_corto": {
+    "valor": -70.2,
+    "cambio": -36.0,
+    "rango_cambio": [
+     -74.7,
+     -23.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": -57.7,
+    "cambio": -25.2,
+    "rango_cambio": [
+     -41.7,
+     7.56
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": -35.7,
+    "cambio": -23.4,
+    "rango_cambio": [
+     -26.4,
+     -8.06
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": -65.1,
+    "cambio": -44.2,
+    "rango_cambio": [
+     -54.5,
+     -8.68
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": -16.2,
+    "cambio": -1.41,
+    "rango_cambio": [
+     -35.8,
+     85.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": -27.2,
+    "cambio": 0.83,
+    "rango_cambio": [
+     -37.5,
+     3.36
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "prcptot": {
+   "nombre": "Lluvia anual (mm)",
+   "historico": 1008.8,
+   "ssp245_corto": {
+    "valor": 996.4,
+    "cambio": 6.42,
+    "rango_cambio": [
+     -121.1,
+     58.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 1031.9,
+    "cambio": 15.9,
+    "rango_cambio": [
+     -106.6,
+     126.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 1033.5,
+    "cambio": -12.7,
+    "rango_cambio": [
+     -72.6,
+     69.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 1032.2,
+    "cambio": 13.7,
+    "rango_cambio": [
+     -60.4,
+     103.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 1052.5,
+    "cambio": 55.0,
+    "rango_cambio": [
+     -33.0,
+     106.8
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 1032.6,
+    "cambio": 0.68,
+    "rango_cambio": [
+     -15.0,
+     76.8
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "r20mm": {
+   "nombre": "Días con lluvia ≥ 20 mm",
+   "historico": 14.7,
+   "ssp245_corto": {
+    "valor": 13.5,
+    "cambio": -1.12,
+    "rango_cambio": [
+     -1.66,
+     0.87
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 14.5,
+    "cambio": -0.16,
+    "rango_cambio": [
+     -1.21,
+     2.13
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 14.6,
+    "cambio": 0.35,
+    "rango_cambio": [
+     -1.67,
+     2.41
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 14.8,
+    "cambio": -0.05,
+    "rango_cambio": [
+     -1.47,
+     2.5
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 15.1,
+    "cambio": 1.77,
+    "rango_cambio": [
+     -0.93,
+     2.28
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 14.0,
+    "cambio": 0.03,
+    "rango_cambio": [
+     -0.58,
+     1.93
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "r95p": {
+   "nombre": "Lluvia en días extremos, >p95 (mm/año)",
+   "historico": 209.5,
+   "ssp245_corto": {
+    "valor": 257.2,
+    "cambio": 57.6,
+    "rango_cambio": [
+     -61.4,
+     74.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 222.0,
+    "cambio": 12.5,
+    "rango_cambio": [
+     -55.8,
+     74.2
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 248.1,
+    "cambio": -3.43,
+    "rango_cambio": [
+     -29.3,
+     103.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 237.6,
+    "cambio": 5.87,
+    "rango_cambio": [
+     -10.5,
+     80.5
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 266.1,
+    "cambio": 61.1,
+    "rango_cambio": [
+     5.59,
+     124.3
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 256.0,
+    "cambio": 15.9,
+    "rango_cambio": [
+     -11.6,
+     75.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "rx1day": {
+   "nombre": "Lluvia máx. en 1 día (mm)",
+   "historico": 55.9,
+   "ssp245_corto": {
+    "valor": 59.5,
+    "cambio": 8.97,
+    "rango_cambio": [
+     -8.57,
+     11.2
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 66.1,
+    "cambio": 12.4,
+    "rango_cambio": [
+     -5.3,
+     15.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 60.2,
+    "cambio": 5.59,
+    "rango_cambio": [
+     -3.49,
+     10.9
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 63.1,
+    "cambio": 8.25,
+    "rango_cambio": [
+     -0.16,
+     9.68
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 66.2,
+    "cambio": 7.05,
+    "rango_cambio": [
+     1.36,
+     9.26
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 65.0,
+    "cambio": 9.15,
+    "rango_cambio": [
+     -2.43,
+     12.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "rx5day": {
+   "nombre": "Lluvia máx. en 5 días (mm)",
+   "historico": 92.0,
+   "ssp245_corto": {
+    "valor": 101.6,
+    "cambio": 7.01,
+    "rango_cambio": [
+     -2.44,
+     11.9
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 108.0,
+    "cambio": 15.6,
+    "rango_cambio": [
+     -10.3,
+     34.1
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 105.8,
+    "cambio": 13.8,
+    "rango_cambio": [
+     -14.8,
+     18.7
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 107.9,
+    "cambio": 8.9,
+    "rango_cambio": [
+     2.24,
+     20.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 112.0,
+    "cambio": 14.7,
+    "rango_cambio": [
+     -1.27,
+     35.2
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 115.0,
+    "cambio": 11.0,
+    "rango_cambio": [
+     1.28,
+     25.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "thi72": {
+   "nombre": "Días con ITH ≥ 72 (alerta)",
+   "historico": 58.0,
+   "ssp245_corto": {
+    "valor": 71.7,
+    "cambio": 11.8,
+    "rango_cambio": [
+     4.66,
+     18.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 82.9,
+    "cambio": 24.1,
+    "rango_cambio": [
+     17.7,
+     24.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 89.9,
+    "cambio": 30.7,
+    "rango_cambio": [
+     23.9,
+     36.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 71.8,
+    "cambio": 11.4,
+    "rango_cambio": [
+     9.86,
+     16.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 83.7,
+    "cambio": 25.5,
+    "rango_cambio": [
+     20.3,
+     32.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 124.1,
+    "cambio": 66.5,
+    "rango_cambio": [
+     53.2,
+     81.0
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "thi79": {
+   "nombre": "Días con ITH ≥ 79 (peligro)",
+   "historico": 4.12,
+   "ssp245_corto": {
+    "valor": 7.18,
+    "cambio": 3.06,
+    "rango_cambio": [
+     1.69,
+     3.87
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 9.63,
+    "cambio": 6.03,
+    "rango_cambio": [
+     4.95,
+     7.52
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 14.2,
+    "cambio": 9.48,
+    "rango_cambio": [
+     7.86,
+     11.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 8.93,
+    "cambio": 4.04,
+    "rango_cambio": [
+     1.73,
+     5.99
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 12.5,
+    "cambio": 8.33,
+    "rango_cambio": [
+     5.86,
+     9.65
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 37.8,
+    "cambio": 30.0,
+    "rango_cambio": [
+     24.6,
+     43.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tx35": {
+   "nombre": "Días con máx. > 35 °C al año",
+   "historico": 3.88,
+   "ssp245_corto": {
+    "valor": 6.37,
+    "cambio": 2.5,
+    "rango_cambio": [
+     1.92,
+     4.05
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 8.44,
+    "cambio": 4.59,
+    "rango_cambio": [
+     3.79,
+     5.08
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 9.28,
+    "cambio": 6.02,
+    "rango_cambio": [
+     4.67,
+     6.56
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 6.83,
+    "cambio": 2.61,
+    "rango_cambio": [
+     2.33,
+     4.33
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 8.83,
+    "cambio": 5.07,
+    "rango_cambio": [
+     3.65,
+     6.83
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 17.2,
+    "cambio": 14.0,
+    "rango_cambio": [
+     12.6,
+     27.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tx35_djf": {
+   "nombre": "Días con máx. > 35 °C en dic-feb",
+   "historico": 3.75,
+   "ssp245_corto": {
+    "valor": 6.19,
+    "cambio": 2.44,
+    "rango_cambio": [
+     1.42,
+     3.68
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 8.4,
+    "cambio": 4.15,
+    "rango_cambio": [
+     3.56,
+     4.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 8.61,
+    "cambio": 4.86,
+    "rango_cambio": [
+     4.04,
+     5.77
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 6.18,
+    "cambio": 2.58,
+    "rango_cambio": [
+     2.33,
+     3.96
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 8.45,
+    "cambio": 4.88,
+    "rango_cambio": [
+     3.22,
+     6.21
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 14.6,
+    "cambio": 11.8,
+    "rango_cambio": [
+     10.3,
+     23.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "txx": {
+   "nombre": "Temperatura máxima absoluta (°C)",
+   "historico": 36.3,
+   "ssp245_corto": {
+    "valor": 37.1,
+    "cambio": 0.8,
+    "rango_cambio": [
+     0.75,
+     1.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 37.7,
+    "cambio": 1.4,
+    "rango_cambio": [
+     0.91,
+     1.71
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 37.9,
+    "cambio": 1.57,
+    "rango_cambio": [
+     1.3,
+     2.05
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 37.2,
+    "cambio": 0.88,
+    "rango_cambio": [
+     0.61,
+     1.38
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 37.6,
+    "cambio": 1.37,
+    "rango_cambio": [
+     1.25,
+     2.59
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 39.4,
+    "cambio": 3.36,
+    "rango_cambio": [
+     3.09,
+     4.87
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "wb": {
+   "nombre": "Balance P − ETP anual (mm)",
+   "historico": -232.2,
+   "ssp245_corto": {
+    "valor": -273.3,
+    "cambio": -12.5,
+    "rango_cambio": [
+     -154.4,
+     42.1
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": -241.4,
+    "cambio": 28.7,
+    "rango_cambio": [
+     -152.4,
+     102.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": -249.3,
+    "cambio": -27.2,
+    "rango_cambio": [
+     -121.4,
+     33.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": -214.1,
+    "cambio": 9.59,
+    "rango_cambio": [
+     -97.8,
+     104.7
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": -219.5,
+    "cambio": 12.7,
+    "rango_cambio": [
+     -73.3,
+     79.1
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": -281.7,
+    "cambio": -59.7,
+    "rango_cambio": [
+     -113.2,
+     -32.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "wb_djfm": {
+   "nombre": "Balance P − ETP dic-mar (mm)",
+   "historico": -177.2,
+   "ssp245_corto": {
+    "valor": -215.3,
+    "cambio": -36.1,
+    "rango_cambio": [
+     -87.4,
+     -9.16
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": -217.2,
+    "cambio": -41.2,
+    "rango_cambio": [
+     -46.5,
+     3.44
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": -170.8,
+    "cambio": -0.98,
+    "rango_cambio": [
+     -42.8,
+     46.6
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": -190.9,
+    "cambio": -22.7,
+    "rango_cambio": [
+     -33.2,
+     1.09
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": -142.7,
+    "cambio": 25.6,
+    "rango_cambio": [
+     -10.8,
+     78.2
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": -191.2,
+    "cambio": -21.1,
+    "rango_cambio": [
+     -77.7,
+     0.84
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei12_dur_max": {
+   "nombre": "Sequía anual más larga, SPEI-12 ≤ −1 (meses seguidos)",
+   "historico": 13.2,
+   "ssp245_corto": {
+    "valor": 14.0,
+    "cambio": -1.95,
+    "rango_cambio": [
+     -9.69,
+     4.41
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 11.1,
+    "cambio": -4.95,
+    "rango_cambio": [
+     -9.22,
+     6.56
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 14.1,
+    "cambio": -0.49,
+    "rango_cambio": [
+     -10.9,
+     6.61
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 19.9,
+    "cambio": 8.95,
+    "rango_cambio": [
+     -4.47,
+     11.8
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 18.9,
+    "cambio": 3.0,
+    "rango_cambio": [
+     -5.23,
+     15.7
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 16.0,
+    "cambio": 3.06,
+    "rango_cambio": [
+     -5.18,
+     13.0
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "spei12_freq_humeda": {
+   "nombre": "Meses con exceso hídrico anual, SPEI-12 ≥ 1 (%)",
+   "historico": 18.7,
+   "ssp245_corto": {
+    "valor": 11.2,
+    "cambio": -7.67,
+    "rango_cambio": [
+     -11.2,
+     -1.16
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 13.9,
+    "cambio": -7.78,
+    "rango_cambio": [
+     -10.3,
+     6.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 20.7,
+    "cambio": -0.95,
+    "rango_cambio": [
+     -9.15,
+     4.65
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 16.5,
+    "cambio": -1.26,
+    "rango_cambio": [
+     -7.33,
+     5.22
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 8.91,
+    "cambio": -9.73,
+    "rango_cambio": [
+     -11.8,
+     4.64
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 6.54,
+    "cambio": -9.29,
+    "rango_cambio": [
+     -15.3,
+     4.99
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei12_freq_seca": {
+   "nombre": "Meses con sequía anual, SPEI-12 ≤ −1 (%)",
+   "historico": 16.4,
+   "ssp245_corto": {
+    "valor": 14.0,
+    "cambio": -2.27,
+    "rango_cambio": [
+     -7.84,
+     5.75
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 17.4,
+    "cambio": 0.25,
+    "rango_cambio": [
+     -3.63,
+     12.5
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 17.5,
+    "cambio": 1.18,
+    "rango_cambio": [
+     -7.18,
+     10.6
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 22.0,
+    "cambio": 4.83,
+    "rango_cambio": [
+     -1.01,
+     13.0
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 15.1,
+    "cambio": -2.11,
+    "rango_cambio": [
+     -5.3,
+     20.6
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 25.0,
+    "cambio": 9.09,
+    "rango_cambio": [
+     -1.13,
+     15.3
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei12_freq_severa": {
+   "nombre": "Meses con sequía anual severa, SPEI-12 ≤ −1,5 (%)",
+   "historico": 5.53,
+   "ssp245_corto": {
+    "valor": 3.33,
+    "cambio": -1.46,
+    "rango_cambio": [
+     -5.5,
+     5.75
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 5.42,
+    "cambio": -0.74,
+    "rango_cambio": [
+     -2.02,
+     10.3
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 5.4,
+    "cambio": -1.19,
+    "rango_cambio": [
+     -3.61,
+     3.54
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 8.47,
+    "cambio": 2.32,
+    "rango_cambio": [
+     0.75,
+     9.54
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 7.06,
+    "cambio": 1.53,
+    "rango_cambio": [
+     -2.94,
+     14.9
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 6.04,
+    "cambio": 1.25,
+    "rango_cambio": [
+     -2.13,
+     15.1
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "spei12_media": {
+   "nombre": "SPEI-12 medio",
+   "historico": 0.01,
+   "ssp245_corto": {
+    "valor": -0.02,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.31,
+     0.14
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": -0.09,
+    "cambio": -0.1,
+    "rango_cambio": [
+     -0.27,
+     0.17
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": -0.06,
+    "cambio": -0.08,
+    "rango_cambio": [
+     -0.24,
+     0.17
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": -0.18,
+    "cambio": -0.19,
+    "rango_cambio": [
+     -0.33,
+     0.2
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": -0.06,
+    "cambio": -0.06,
+    "rango_cambio": [
+     -0.65,
+     0.13
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": -0.24,
+    "cambio": -0.25,
+    "rango_cambio": [
+     -0.64,
+     0.05
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei3_feb": {
+   "nombre": "SPEI-3 de dic-feb (verano), promedio",
+   "historico": 0.01,
+   "ssp245_corto": {
+    "valor": -0.02,
+    "cambio": -0.01,
+    "rango_cambio": [
+     -0.14,
+     0.03
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": -0.03,
+    "cambio": -0.04,
+    "rango_cambio": [
+     -0.14,
+     0.1
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 0.07,
+    "cambio": 0.06,
+    "rango_cambio": [
+     -0.03,
+     0.17
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 0.05,
+    "cambio": 0.04,
+    "rango_cambio": [
+     -0.1,
+     0.12
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": -0.02,
+    "cambio": -0.02,
+    "rango_cambio": [
+     -0.06,
+     0.25
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": -0.04,
+    "cambio": -0.05,
+    "rango_cambio": [
+     -0.45,
+     0.05
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei3_freq_humeda": {
+   "nombre": "Meses con exceso estacional, SPEI-3 ≥ 1 (%)",
+   "historico": 18.5,
+   "ssp245_corto": {
+    "valor": 16.3,
+    "cambio": -2.62,
+    "rango_cambio": [
+     -4.36,
+     0.88
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 14.8,
+    "cambio": -3.74,
+    "rango_cambio": [
+     -6.26,
+     4.33
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 17.0,
+    "cambio": -2.91,
+    "rango_cambio": [
+     -5.33,
+     4.27
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_corto": {
+    "valor": 14.3,
+    "cambio": -3.35,
+    "rango_cambio": [
+     -5.26,
+     1.83
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 13.3,
+    "cambio": -5.31,
+    "rango_cambio": [
+     -7.89,
+     3.06
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 13.5,
+    "cambio": -5.05,
+    "rango_cambio": [
+     -6.75,
+     2.07
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei3_freq_seca": {
+   "nombre": "Meses con sequía estacional, SPEI-3 ≤ −1 (%)",
+   "historico": 16.9,
+   "ssp245_corto": {
+    "valor": 17.3,
+    "cambio": 0.37,
+    "rango_cambio": [
+     -4.34,
+     5.13
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_medio": {
+    "valor": 18.8,
+    "cambio": 0.08,
+    "rango_cambio": [
+     -2.92,
+     8.82
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp245_largo": {
+    "valor": 20.2,
+    "cambio": 1.72,
+    "rango_cambio": [
+     -0.12,
+     4.88
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 24.0,
+    "cambio": 5.57,
+    "rango_cambio": [
+     -1.39,
+     9.83
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 19.6,
+    "cambio": 2.92,
+    "rango_cambio": [
+     -1.75,
+     15.4
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 21.5,
+    "cambio": 4.88,
+    "rango_cambio": [
+     -0.04,
+     13.6
+    ],
+    "modelos_de_acuerdo": "4/5"
+   }
+  },
+  "spei3_mar_mani_freq_seca": {
+   "nombre": "Maní: años con ene-mar seco, SPEI-3 de marzo ≤ −1 (%)",
+   "historico": 15.0,
+   "ssp245_corto": {
+    "valor": 15.0,
+    "cambio": 0.0,
+    "rango_cambio": [
+     -3.26,
+     5.15
+    ],
+    "modelos_de_acuerdo": "2/5"
+   },
+   "ssp245_medio": {
+    "valor": 25.0,
+    "cambio": 10.0,
+    "rango_cambio": [
+     2.6,
+     14.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 30.0,
+    "cambio": 14.2,
+    "rango_cambio": [
+     3.96,
+     18.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 24.9,
+    "cambio": 11.1,
+    "rango_cambio": [
+     3.79,
+     17.8
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 24.5,
+    "cambio": 9.54,
+    "rango_cambio": [
+     -9.93,
+     23.6
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_largo": {
+    "valor": 24.9,
+    "cambio": 14.9,
+    "rango_cambio": [
+     -9.88,
+     22.5
+    ],
+    "modelos_de_acuerdo": "3/5"
+   }
+  },
+  "anios_con_helada": {
+   "nombre": "Años con al menos una helada (%)",
+   "historico": 100.0,
+   "ssp245_corto": {
+    "valor": 95.8,
+    "cambio": -4.18,
+    "rango_cambio": [
+     -22.0,
+     -0.04
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 99.9,
+    "cambio": -0.1,
+    "rango_cambio": [
+     -36.6,
+     -0.04
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 85.7,
+    "cambio": -14.3,
+    "rango_cambio": [
+     -50.6,
+     -3.44
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 99.8,
+    "cambio": -0.21,
+    "rango_cambio": [
+     -24.4,
+     0.0
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 95.0,
+    "cambio": -5.0,
+    "rango_cambio": [
+     -25.1,
+     -0.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 61.6,
+    "cambio": -38.4,
+    "rango_cambio": [
+     -68.6,
+     -21.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "helada_primera_doy": {
+   "nombre": "Fecha media de la primera helada (día del año)",
+   "historico": 159.5,
+   "historico_fecha": "09/06",
+   "ssp245_corto": {
+    "valor": 164.3,
+    "cambio": 5.2,
+    "rango_cambio": [
+     0.02,
+     10.9
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "fecha": "13/06"
+   },
+   "ssp245_medio": {
+    "valor": 174.1,
+    "cambio": 11.9,
+    "rango_cambio": [
+     2.59,
+     16.3
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "23/06"
+   },
+   "ssp245_largo": {
+    "valor": 177.6,
+    "cambio": 18.1,
+    "rango_cambio": [
+     13.9,
+     23.0
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "27/06"
+   },
+   "ssp585_corto": {
+    "valor": 162.7,
+    "cambio": 3.1,
+    "rango_cambio": [
+     -2.78,
+     9.42
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "fecha": "12/06"
+   },
+   "ssp585_medio": {
+    "valor": 163.6,
+    "cambio": 10.2,
+    "rango_cambio": [
+     4.73,
+     13.3
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "13/06"
+   },
+   "ssp585_largo": {
+    "valor": 183.7,
+    "cambio": 24.2,
+    "rango_cambio": [
+     13.5,
+     30.2
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "03/07"
+   }
+  },
+  "helada_ultima_doy": {
+   "nombre": "Fecha media de la última helada (día del año)",
+   "historico": 231.9,
+   "historico_fecha": "20/08",
+   "ssp245_corto": {
+    "valor": 220.5,
+    "cambio": -14.7,
+    "rango_cambio": [
+     -15.6,
+     -5.69
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "09/08"
+   },
+   "ssp245_medio": {
+    "valor": 216.8,
+    "cambio": -13.2,
+    "rango_cambio": [
+     -17.5,
+     -5.96
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "05/08"
+   },
+   "ssp245_largo": {
+    "valor": 215.0,
+    "cambio": -16.9,
+    "rango_cambio": [
+     -31.3,
+     -11.4
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "03/08"
+   },
+   "ssp585_corto": {
+    "valor": 226.1,
+    "cambio": -6.04,
+    "rango_cambio": [
+     -10.5,
+     -5.74
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "14/08"
+   },
+   "ssp585_medio": {
+    "valor": 213.3,
+    "cambio": -19.3,
+    "rango_cambio": [
+     -21.6,
+     -9.8
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "01/08"
+   },
+   "ssp585_largo": {
+    "valor": 204.4,
+    "cambio": -39.2,
+    "rango_cambio": [
+     -40.8,
+     -14.1
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "fecha": "23/07"
+   }
+  },
+  "lluvia_anual": {
+   "nombre": "Lluvia anual (mm)",
+   "historico": 1024.1,
+   "ssp245_corto": {
+    "valor": 1027.1,
+    "cambio": 11.1,
+    "rango_cambio": [
+     -54.1,
+     47.8
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 1.1,
+    "rango_cambio_pct": [
+     -5.08,
+     4.9
+    ]
+   },
+   "ssp245_medio": {
+    "valor": 1012.9,
+    "cambio": -11.2,
+    "rango_cambio": [
+     -42.6,
+     62.4
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": -1.09,
+    "rango_cambio_pct": [
+     -4.01,
+     6.46
+    ]
+   },
+   "ssp245_largo": {
+    "valor": 1059.8,
+    "cambio": 25.5,
+    "rango_cambio": [
+     -26.3,
+     79.0
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": 2.53,
+    "rango_cambio_pct": [
+     -2.57,
+     8.01
+    ]
+   },
+   "ssp585_corto": {
+    "valor": 1019.6,
+    "cambio": -10.6,
+    "rango_cambio": [
+     -57.0,
+     63.3
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": -1.03,
+    "rango_cambio_pct": [
+     -5.32,
+     6.44
+    ]
+   },
+   "ssp585_medio": {
+    "valor": 1014.6,
+    "cambio": 13.7,
+    "rango_cambio": [
+     -83.0,
+     52.7
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 1.36,
+    "rango_cambio_pct": [
+     -7.87,
+     5.09
+    ]
+   },
+   "ssp585_largo": {
+    "valor": 1036.9,
+    "cambio": 26.8,
+    "rango_cambio": [
+     -32.5,
+     113.1
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 2.66,
+    "rango_cambio_pct": [
+     -3.07,
+     11.4
+    ]
+   }
+  },
+  "lluvia_djf": {
+   "nombre": "Lluvia verano (dic-feb) (mm)",
+   "historico": 308.1,
+   "ssp245_corto": {
+    "valor": 300.7,
+    "cambio": -0.5,
+    "rango_cambio": [
+     -5.79,
+     8.62
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": -0.16,
+    "rango_cambio_pct": [
+     -1.88,
+     2.98
+    ]
+   },
+   "ssp245_medio": {
+    "valor": 310.8,
+    "cambio": 1.81,
+    "rango_cambio": [
+     -5.35,
+     21.6
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": 0.58,
+    "rango_cambio_pct": [
+     -1.74,
+     7.44
+    ]
+   },
+   "ssp245_largo": {
+    "valor": 329.7,
+    "cambio": 21.6,
+    "rango_cambio": [
+     2.8,
+     40.4
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": 7.01,
+    "rango_cambio_pct": [
+     0.81,
+     13.4
+    ]
+   },
+   "ssp585_corto": {
+    "valor": 320.3,
+    "cambio": 15.1,
+    "rango_cambio": [
+     -6.58,
+     31.5
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": 5.25,
+    "rango_cambio_pct": [
+     -2.15,
+     10.5
+    ]
+   },
+   "ssp585_medio": {
+    "valor": 335.3,
+    "cambio": 23.5,
+    "rango_cambio": [
+     0.0,
+     45.5
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": 7.51,
+    "rango_cambio_pct": [
+     0.04,
+     15.4
+    ]
+   },
+   "ssp585_largo": {
+    "valor": 320.2,
+    "cambio": 22.7,
+    "rango_cambio": [
+     -6.79,
+     43.1
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 7.38,
+    "rango_cambio_pct": [
+     -2.18,
+     14.9
+    ]
+   }
+  },
+  "lluvia_jja": {
+   "nombre": "Lluvia invierno (jun-ago) (mm)",
+   "historico": 164.7,
+   "ssp245_corto": {
+    "valor": 161.8,
+    "cambio": 6.98,
+    "rango_cambio": [
+     -24.8,
+     22.9
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 4.37,
+    "rango_cambio_pct": [
+     -14.5,
+     13.3
+    ]
+   },
+   "ssp245_medio": {
+    "valor": 157.4,
+    "cambio": -0.7,
+    "rango_cambio": [
+     -19.3,
+     13.6
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": -0.39,
+    "rango_cambio_pct": [
+     -11.5,
+     8.61
+    ]
+   },
+   "ssp245_largo": {
+    "valor": 160.5,
+    "cambio": 4.08,
+    "rango_cambio": [
+     -9.83,
+     23.0
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 2.8,
+    "rango_cambio_pct": [
+     -5.9,
+     13.5
+    ]
+   },
+   "ssp585_corto": {
+    "valor": 164.4,
+    "cambio": 10.4,
+    "rango_cambio": [
+     -23.9,
+     19.1
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 6.31,
+    "rango_cambio_pct": [
+     -13.8,
+     12.5
+    ]
+   },
+   "ssp585_medio": {
+    "valor": 167.4,
+    "cambio": 1.85,
+    "rango_cambio": [
+     -19.8,
+     9.0
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 1.04,
+    "rango_cambio_pct": [
+     -12.2,
+     5.53
+    ]
+   },
+   "ssp585_largo": {
+    "valor": 171.8,
+    "cambio": 12.3,
+    "rango_cambio": [
+     -27.7,
+     36.8
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 7.73,
+    "rango_cambio_pct": [
+     -16.4,
+     21.0
+    ]
+   }
+  },
+  "lluvia_mam": {
+   "nombre": "Lluvia otoño (mar-may) (mm)",
+   "historico": 307.4,
+   "ssp245_corto": {
+    "valor": 300.9,
+    "cambio": 2.46,
+    "rango_cambio": [
+     -30.8,
+     37.9
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 0.82,
+    "rango_cambio_pct": [
+     -9.61,
+     14.2
+    ]
+   },
+   "ssp245_medio": {
+    "valor": 301.8,
+    "cambio": -5.59,
+    "rango_cambio": [
+     -22.3,
+     35.3
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": -1.82,
+    "rango_cambio_pct": [
+     -7.16,
+     13.7
+    ]
+   },
+   "ssp245_largo": {
+    "valor": 327.1,
+    "cambio": 15.9,
+    "rango_cambio": [
+     -41.1,
+     67.3
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 5.07,
+    "rango_cambio_pct": [
+     -13.7,
+     25.5
+    ]
+   },
+   "ssp585_corto": {
+    "valor": 299.9,
+    "cambio": -17.7,
+    "rango_cambio": [
+     -30.8,
+     41.2
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": -5.68,
+    "rango_cambio_pct": [
+     -9.86,
+     15.9
+    ]
+   },
+   "ssp585_medio": {
+    "valor": 317.0,
+    "cambio": 9.56,
+    "rango_cambio": [
+     -49.3,
+     45.5
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 3.11,
+    "rango_cambio_pct": [
+     -16.0,
+     17.3
+    ]
+   },
+   "ssp585_largo": {
+    "valor": 330.6,
+    "cambio": 19.5,
+    "rango_cambio": [
+     -27.1,
+     93.1
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 6.26,
+    "rango_cambio_pct": [
+     -8.74,
+     35.2
+    ]
+   }
+  },
+  "lluvia_son": {
+   "nombre": "Lluvia primavera (sep-nov) (mm)",
+   "historico": 262.1,
+   "ssp245_corto": {
+    "valor": 245.7,
+    "cambio": 4.6,
+    "rango_cambio": [
+     -50.0,
+     21.5
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 1.75,
+    "rango_cambio_pct": [
+     -17.9,
+     8.43
+    ]
+   },
+   "ssp245_medio": {
+    "valor": 262.5,
+    "cambio": 1.23,
+    "rango_cambio": [
+     -28.8,
+     22.6
+    ],
+    "modelos_de_acuerdo": "3/5",
+    "cambio_pct": 0.47,
+    "rango_cambio_pct": [
+     -10.6,
+     8.77
+    ]
+   },
+   "ssp245_largo": {
+    "valor": 235.9,
+    "cambio": -26.3,
+    "rango_cambio": [
+     -28.1,
+     4.39
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": -9.23,
+    "rango_cambio_pct": [
+     -10.6,
+     1.65
+    ]
+   },
+   "ssp585_corto": {
+    "valor": 246.2,
+    "cambio": -17.7,
+    "rango_cambio": [
+     -36.4,
+     6.8
+    ],
+    "modelos_de_acuerdo": "4/5",
+    "cambio_pct": -6.71,
+    "rango_cambio_pct": [
+     -13.4,
+     3.2
+    ]
+   },
+   "ssp585_medio": {
+    "valor": 233.2,
+    "cambio": -5.67,
+    "rango_cambio": [
+     -53.3,
+     -2.14
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "cambio_pct": -2.16,
+    "rango_cambio_pct": [
+     -20.3,
+     -0.8
+    ]
+   },
+   "ssp585_largo": {
+    "valor": 253.2,
+    "cambio": -19.4,
+    "rango_cambio": [
+     -32.6,
+     -2.83
+    ],
+    "modelos_de_acuerdo": "5/5",
+    "cambio_pct": -8.27,
+    "rango_cambio_pct": [
+     -11.6,
+     -1.08
+    ]
+   }
+  },
+  "olas_calor_dias": {
+   "nombre": "Días en ola de calor por temporada",
+   "historico": 0.62,
+   "ssp245_corto": {
+    "valor": 2.13,
+    "cambio": 1.25,
+    "rango_cambio": [
+     0.69,
+     1.68
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 2.1,
+    "cambio": 1.67,
+    "rango_cambio": [
+     0.39,
+     2.13
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 5.06,
+    "cambio": 4.14,
+    "rango_cambio": [
+     3.27,
+     4.79
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 2.38,
+    "cambio": 1.29,
+    "rango_cambio": [
+     0.85,
+     2.26
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 3.62,
+    "cambio": 1.76,
+    "rango_cambio": [
+     1.56,
+     5.95
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 13.2,
+    "cambio": 11.6,
+    "rango_cambio": [
+     11.1,
+     29.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "olas_calor_duracion": {
+   "nombre": "Duración media de las olas de calor (días)",
+   "historico": 3.06,
+   "ssp245_corto": {
+    "valor": 3.77,
+    "cambio": 0.71,
+    "rango_cambio": [
+     -0.01,
+     1.1
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 3.64,
+    "cambio": 0.64,
+    "rango_cambio": [
+     -0.11,
+     0.86
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 3.97,
+    "cambio": 0.76,
+    "rango_cambio": [
+     0.25,
+     0.96
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 3.64,
+    "cambio": 0.59,
+    "rango_cambio": [
+     -0.47,
+     1.07
+    ],
+    "modelos_de_acuerdo": "3/5"
+   },
+   "ssp585_medio": {
+    "valor": 3.55,
+    "cambio": 0.3,
+    "rango_cambio": [
+     0.04,
+     0.62
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_largo": {
+    "valor": 4.06,
+    "cambio": 0.92,
+    "rango_cambio": [
+     0.69,
+     1.11
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "olas_calor_n": {
+   "nombre": "Olas de calor por temporada (oct-mar)",
+   "historico": 0.21,
+   "ssp245_corto": {
+    "valor": 0.56,
+    "cambio": 0.25,
+    "rango_cambio": [
+     0.1,
+     0.46
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 0.55,
+    "cambio": 0.41,
+    "rango_cambio": [
+     0.04,
+     0.55
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 1.28,
+    "cambio": 0.97,
+    "rango_cambio": [
+     0.81,
+     1.21
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 0.74,
+    "cambio": 0.36,
+    "rango_cambio": [
+     0.21,
+     0.65
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 1.02,
+    "cambio": 0.52,
+    "rango_cambio": [
+     0.41,
+     1.54
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 3.38,
+    "cambio": 2.79,
+    "rango_cambio": [
+     2.67,
+     6.57
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "periodo_libre_heladas": {
+   "nombre": "Período libre de heladas (días)",
+   "historico": 291.7,
+   "ssp245_corto": {
+    "valor": 314.2,
+    "cambio": 19.1,
+    "rango_cambio": [
+     13.0,
+     27.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 323.7,
+    "cambio": 22.9,
+    "rango_cambio": [
+     16.7,
+     34.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 336.2,
+    "cambio": 44.5,
+    "rango_cambio": [
+     29.0,
+     54.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 297.3,
+    "cambio": 10.3,
+    "rango_cambio": [
+     3.54,
+     20.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 318.2,
+    "cambio": 28.5,
+    "rango_cambio": [
+     21.3,
+     32.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 356.6,
+    "cambio": 63.6,
+    "rango_cambio": [
+     37.8,
+     77.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmax_anual": {
+   "nombre": "Temperatura máxima media anual (°C)",
+   "historico": 22.1,
+   "ssp245_corto": {
+    "valor": 22.8,
+    "cambio": 0.72,
+    "rango_cambio": [
+     0.38,
+     0.76
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 23.1,
+    "cambio": 0.99,
+    "rango_cambio": [
+     0.63,
+     1.12
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 23.6,
+    "cambio": 1.56,
+    "rango_cambio": [
+     1.02,
+     1.67
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 22.8,
+    "cambio": 0.71,
+    "rango_cambio": [
+     0.49,
+     0.73
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 23.3,
+    "cambio": 1.18,
+    "rango_cambio": [
+     1.03,
+     1.36
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 25.0,
+    "cambio": 2.97,
+    "rango_cambio": [
+     2.39,
+     3.64
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmax_djf": {
+   "nombre": "Temperatura máxima media verano (dic-feb) (°C)",
+   "historico": 28.3,
+   "ssp245_corto": {
+    "valor": 28.9,
+    "cambio": 0.49,
+    "rango_cambio": [
+     0.38,
+     0.95
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 29.3,
+    "cambio": 0.85,
+    "rango_cambio": [
+     0.75,
+     1.26
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 29.7,
+    "cambio": 1.4,
+    "rango_cambio": [
+     0.86,
+     1.78
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 29.2,
+    "cambio": 0.85,
+    "rango_cambio": [
+     0.32,
+     0.94
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 29.4,
+    "cambio": 1.13,
+    "rango_cambio": [
+     0.85,
+     1.69
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 31.2,
+    "cambio": 2.83,
+    "rango_cambio": [
+     2.28,
+     4.37
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmax_jja": {
+   "nombre": "Temperatura máxima media invierno (jun-ago) (°C)",
+   "historico": 15.8,
+   "ssp245_corto": {
+    "valor": 16.5,
+    "cambio": 0.72,
+    "rango_cambio": [
+     0.07,
+     1.01
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 16.7,
+    "cambio": 0.81,
+    "rango_cambio": [
+     0.31,
+     1.22
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 17.3,
+    "cambio": 1.51,
+    "rango_cambio": [
+     0.81,
+     1.84
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 16.3,
+    "cambio": 0.48,
+    "rango_cambio": [
+     0.27,
+     1.07
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 16.8,
+    "cambio": 0.96,
+    "rango_cambio": [
+     0.83,
+     1.39
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 18.6,
+    "cambio": 2.79,
+    "rango_cambio": [
+     2.21,
+     2.91
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmax_mam": {
+   "nombre": "Temperatura máxima media otoño (mar-may) (°C)",
+   "historico": 22.3,
+   "ssp245_corto": {
+    "valor": 23.0,
+    "cambio": 0.65,
+    "rango_cambio": [
+     0.4,
+     1.0
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 23.5,
+    "cambio": 1.15,
+    "rango_cambio": [
+     0.47,
+     1.37
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 23.7,
+    "cambio": 1.4,
+    "rango_cambio": [
+     0.92,
+     1.89
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 23.0,
+    "cambio": 0.64,
+    "rango_cambio": [
+     0.36,
+     0.78
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 23.3,
+    "cambio": 0.93,
+    "rango_cambio": [
+     0.74,
+     1.51
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 25.2,
+    "cambio": 2.82,
+    "rango_cambio": [
+     2.17,
+     3.93
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmax_son": {
+   "nombre": "Temperatura máxima media primavera (sep-nov) (°C)",
+   "historico": 22.0,
+   "ssp245_corto": {
+    "valor": 22.4,
+    "cambio": 0.43,
+    "rango_cambio": [
+     0.16,
+     0.84
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 22.8,
+    "cambio": 0.86,
+    "rango_cambio": [
+     0.59,
+     1.13
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 23.4,
+    "cambio": 1.41,
+    "rango_cambio": [
+     1.21,
+     1.84
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 22.7,
+    "cambio": 0.8,
+    "rango_cambio": [
+     0.37,
+     0.86
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 23.2,
+    "cambio": 1.19,
+    "rango_cambio": [
+     1.17,
+     1.56
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 24.9,
+    "cambio": 2.96,
+    "rango_cambio": [
+     2.63,
+     3.61
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmedia_anual": {
+   "nombre": "Temperatura media anual (°C)",
+   "historico": 16.9,
+   "ssp245_corto": {
+    "valor": 17.6,
+    "cambio": 0.68,
+    "rango_cambio": [
+     0.47,
+     0.77
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 17.9,
+    "cambio": 0.95,
+    "rango_cambio": [
+     0.81,
+     1.23
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 18.5,
+    "cambio": 1.6,
+    "rango_cambio": [
+     1.29,
+     1.73
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 17.6,
+    "cambio": 0.71,
+    "rango_cambio": [
+     0.54,
+     0.79
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 18.1,
+    "cambio": 1.19,
+    "rango_cambio": [
+     1.08,
+     1.42
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 19.9,
+    "cambio": 3.03,
+    "rango_cambio": [
+     2.58,
+     3.69
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmedia_djf": {
+   "nombre": "Temperatura media verano (dic-feb) (°C)",
+   "historico": 22.8,
+   "ssp245_corto": {
+    "valor": 23.5,
+    "cambio": 0.64,
+    "rango_cambio": [
+     0.31,
+     0.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 23.8,
+    "cambio": 1.0,
+    "rango_cambio": [
+     0.81,
+     1.24
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 24.2,
+    "cambio": 1.4,
+    "rango_cambio": [
+     1.07,
+     1.83
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 23.7,
+    "cambio": 0.77,
+    "rango_cambio": [
+     0.39,
+     0.95
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 24.1,
+    "cambio": 1.34,
+    "rango_cambio": [
+     0.96,
+     1.78
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 25.8,
+    "cambio": 2.97,
+    "rango_cambio": [
+     2.56,
+     4.23
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmedia_jja": {
+   "nombre": "Temperatura media invierno (jun-ago) (°C)",
+   "historico": 10.9,
+   "ssp245_corto": {
+    "valor": 11.7,
+    "cambio": 0.75,
+    "rango_cambio": [
+     0.25,
+     0.98
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 11.7,
+    "cambio": 0.81,
+    "rango_cambio": [
+     0.6,
+     1.23
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 12.6,
+    "cambio": 1.61,
+    "rango_cambio": [
+     1.16,
+     1.85
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 11.6,
+    "cambio": 0.66,
+    "rango_cambio": [
+     0.26,
+     1.18
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 12.0,
+    "cambio": 0.98,
+    "rango_cambio": [
+     0.9,
+     1.37
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 13.9,
+    "cambio": 2.92,
+    "rango_cambio": [
+     2.3,
+     3.09
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmedia_mam": {
+   "nombre": "Temperatura media otoño (mar-may) (°C)",
+   "historico": 17.2,
+   "ssp245_corto": {
+    "valor": 18.1,
+    "cambio": 0.86,
+    "rango_cambio": [
+     0.29,
+     1.08
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 18.3,
+    "cambio": 1.08,
+    "rango_cambio": [
+     0.63,
+     1.57
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 18.7,
+    "cambio": 1.47,
+    "rango_cambio": [
+     1.13,
+     2.07
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 17.7,
+    "cambio": 0.51,
+    "rango_cambio": [
+     0.35,
+     0.91
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 18.3,
+    "cambio": 1.03,
+    "rango_cambio": [
+     0.73,
+     1.53
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 20.1,
+    "cambio": 2.9,
+    "rango_cambio": [
+     2.37,
+     4.26
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmedia_son": {
+   "nombre": "Temperatura media primavera (sep-nov) (°C)",
+   "historico": 16.7,
+   "ssp245_corto": {
+    "valor": 17.3,
+    "cambio": 0.67,
+    "rango_cambio": [
+     0.22,
+     0.74
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 17.7,
+    "cambio": 1.01,
+    "rango_cambio": [
+     0.75,
+     1.21
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 18.2,
+    "cambio": 1.51,
+    "rango_cambio": [
+     1.41,
+     1.88
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 17.4,
+    "cambio": 0.71,
+    "rango_cambio": [
+     0.53,
+     0.85
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 18.0,
+    "cambio": 1.25,
+    "rango_cambio": [
+     1.14,
+     1.57
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 19.5,
+    "cambio": 2.85,
+    "rango_cambio": [
+     2.74,
+     3.54
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmin_anual": {
+   "nombre": "Temperatura mínima media anual (°C)",
+   "historico": 11.7,
+   "ssp245_corto": {
+    "valor": 12.4,
+    "cambio": 0.71,
+    "rango_cambio": [
+     0.47,
+     0.82
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 12.8,
+    "cambio": 1.04,
+    "rango_cambio": [
+     0.88,
+     1.34
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 13.3,
+    "cambio": 1.62,
+    "rango_cambio": [
+     1.54,
+     1.81
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 12.4,
+    "cambio": 0.68,
+    "rango_cambio": [
+     0.55,
+     0.91
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 12.9,
+    "cambio": 1.2,
+    "rango_cambio": [
+     1.14,
+     1.47
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 14.8,
+    "cambio": 3.09,
+    "rango_cambio": [
+     2.76,
+     3.73
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmin_djf": {
+   "nombre": "Temperatura mínima media verano (dic-feb) (°C)",
+   "historico": 17.3,
+   "ssp245_corto": {
+    "valor": 18.0,
+    "cambio": 0.81,
+    "rango_cambio": [
+     0.21,
+     0.84
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 18.3,
+    "cambio": 0.96,
+    "rango_cambio": [
+     0.78,
+     1.35
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 18.7,
+    "cambio": 1.41,
+    "rango_cambio": [
+     1.29,
+     1.89
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 17.9,
+    "cambio": 0.66,
+    "rango_cambio": [
+     0.4,
+     0.98
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 18.7,
+    "cambio": 1.54,
+    "rango_cambio": [
+     1.07,
+     1.87
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 20.4,
+    "cambio": 3.12,
+    "rango_cambio": [
+     2.84,
+     4.08
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmin_jja": {
+   "nombre": "Temperatura mínima media invierno (jun-ago) (°C)",
+   "historico": 6.1,
+   "ssp245_corto": {
+    "valor": 6.89,
+    "cambio": 0.79,
+    "rango_cambio": [
+     0.42,
+     0.95
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 7.07,
+    "cambio": 0.98,
+    "rango_cambio": [
+     0.74,
+     1.26
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 7.7,
+    "cambio": 1.59,
+    "rango_cambio": [
+     1.47,
+     1.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 6.93,
+    "cambio": 0.84,
+    "rango_cambio": [
+     0.25,
+     1.29
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 7.14,
+    "cambio": 1.05,
+    "rango_cambio": [
+     0.95,
+     1.37
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 9.17,
+    "cambio": 3.05,
+    "rango_cambio": [
+     2.38,
+     3.27
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmin_mam": {
+   "nombre": "Temperatura mínima media otoño (mar-may) (°C)",
+   "historico": 12.2,
+   "ssp245_corto": {
+    "valor": 13.2,
+    "cambio": 1.06,
+    "rango_cambio": [
+     0.18,
+     1.17
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 13.4,
+    "cambio": 1.19,
+    "rango_cambio": [
+     0.71,
+     1.77
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 13.7,
+    "cambio": 1.57,
+    "rango_cambio": [
+     1.3,
+     2.25
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 12.6,
+    "cambio": 0.45,
+    "rango_cambio": [
+     0.27,
+     1.03
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 13.2,
+    "cambio": 1.13,
+    "rango_cambio": [
+     0.72,
+     1.55
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 15.1,
+    "cambio": 2.98,
+    "rango_cambio": [
+     2.56,
+     4.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "tmin_son": {
+   "nombre": "Temperatura mínima media primavera (sep-nov) (°C)",
+   "historico": 11.4,
+   "ssp245_corto": {
+    "valor": 12.0,
+    "cambio": 0.54,
+    "rango_cambio": [
+     0.26,
+     0.88
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 12.6,
+    "cambio": 1.15,
+    "rango_cambio": [
+     0.8,
+     1.39
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 13.1,
+    "cambio": 1.68,
+    "rango_cambio": [
+     1.38,
+     2.06
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 12.2,
+    "cambio": 0.82,
+    "rango_cambio": [
+     0.52,
+     0.97
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 12.7,
+    "cambio": 1.32,
+    "rango_cambio": [
+     1.09,
+     1.64
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 14.3,
+    "cambio": 2.88,
+    "rango_cambio": [
+     2.61,
+     3.59
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "gd10_anual": {
+   "nombre": "Grados-día base 10 °C, anual",
+   "historico": 2635.2,
+   "ssp245_corto": {
+    "valor": 2852.7,
+    "cambio": 215.4,
+    "rango_cambio": [
+     145.9,
+     253.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 2959.8,
+    "cambio": 298.2,
+    "rango_cambio": [
+     273.8,
+     403.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 3155.5,
+    "cambio": 524.0,
+    "rango_cambio": [
+     413.6,
+     567.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 2859.3,
+    "cambio": 222.0,
+    "rango_cambio": [
+     190.6,
+     248.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 3032.2,
+    "cambio": 398.7,
+    "rango_cambio": [
+     349.7,
+     472.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 3640.1,
+    "cambio": 1021.5,
+    "rango_cambio": [
+     852.7,
+     1249.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "gd10_sep_abr": {
+   "nombre": "Grados-día base 10 °C, sep-abr (cultivos de verano y plagas)",
+   "historico": 2317.3,
+   "ssp245_corto": {
+    "valor": 2468.4,
+    "cambio": 156.3,
+    "rango_cambio": [
+     84.0,
+     190.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 2556.2,
+    "cambio": 244.8,
+    "rango_cambio": [
+     208.4,
+     299.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 2702.3,
+    "cambio": 381.8,
+    "rango_cambio": [
+     311.7,
+     444.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 2476.4,
+    "cambio": 159.0,
+    "rango_cambio": [
+     137.1,
+     204.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 2604.7,
+    "cambio": 293.3,
+    "rango_cambio": [
+     244.2,
+     380.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 3055.7,
+    "cambio": 735.2,
+    "rango_cambio": [
+     648.8,
+     953.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "gd5_anual": {
+   "nombre": "Grados-día base 5 °C, anual",
+   "historico": 4346.2,
+   "ssp245_corto": {
+    "valor": 4596.8,
+    "cambio": 248.5,
+    "rango_cambio": [
+     167.5,
+     278.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 4707.8,
+    "cambio": 343.3,
+    "rango_cambio": [
+     291.9,
+     446.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 4929.7,
+    "cambio": 581.3,
+    "rango_cambio": [
+     464.1,
+     628.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 4608.5,
+    "cambio": 254.8,
+    "rango_cambio": [
+     196.2,
+     285.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 4775.4,
+    "cambio": 429.2,
+    "rango_cambio": [
+     391.8,
+     514.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 5438.2,
+    "cambio": 1101.8,
+    "rango_cambio": [
+     933.1,
+     1341.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "gd5_may_nov": {
+   "nombre": "Grados-día base 5 °C, may-nov (cultivos de invierno)",
+   "historico": 1889.3,
+   "ssp245_corto": {
+    "valor": 2024.7,
+    "cambio": 135.4,
+    "rango_cambio": [
+     84.2,
+     167.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 2085.1,
+    "cambio": 193.3,
+    "rango_cambio": [
+     147.0,
+     253.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 2212.1,
+    "cambio": 328.7,
+    "rango_cambio": [
+     285.0,
+     347.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 2018.8,
+    "cambio": 129.6,
+    "rango_cambio": [
+     92.5,
+     182.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 2141.0,
+    "cambio": 249.3,
+    "rango_cambio": [
+     215.9,
+     274.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 2488.6,
+    "cambio": 596.8,
+    "rango_cambio": [
+     532.6,
+     696.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "horas_frio": {
+   "nombre": "Horas de frío, T < 7,2 °C, may-ago (horas)",
+   "historico": 624.2,
+   "ssp245_corto": {
+    "valor": 542.1,
+    "cambio": -106.7,
+    "rango_cambio": [
+     -115.6,
+     -53.6
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 500.9,
+    "cambio": -136.4,
+    "rango_cambio": [
+     -184.2,
+     -76.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 423.8,
+    "cambio": -206.2,
+    "rango_cambio": [
+     -249.1,
+     -187.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 523.7,
+    "cambio": -113.5,
+    "rango_cambio": [
+     -164.3,
+     -13.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 487.6,
+    "cambio": -127.8,
+    "rango_cambio": [
+     -183.9,
+     -116.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 265.8,
+    "cambio": -355.9,
+    "rango_cambio": [
+     -385.0,
+     -301.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "horas_frio_0_7": {
+   "nombre": "Horas de frío entre 0 y 7,2 °C, may-ago (horas)",
+   "historico": 589.7,
+   "ssp245_corto": {
+    "valor": 510.6,
+    "cambio": -95.4,
+    "rango_cambio": [
+     -104.5,
+     -36.9
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_medio": {
+    "valor": 474.0,
+    "cambio": -115.7,
+    "rango_cambio": [
+     -162.6,
+     -60.3
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp245_largo": {
+    "valor": 413.6,
+    "cambio": -184.6,
+    "rango_cambio": [
+     -222.6,
+     -153.2
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 499.4,
+    "cambio": -90.2,
+    "rango_cambio": [
+     -142.9,
+     -8.56
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 462.3,
+    "cambio": -113.5,
+    "rango_cambio": [
+     -163.4,
+     -93.8
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 265.2,
+    "cambio": -336.4,
+    "rango_cambio": [
+     -340.7,
+     -263.4
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "unidades_frio_utah": {
+   "nombre": "Unidades de frío Utah modificado, may-ago",
+   "historico": 955.3,
+   "ssp245_corto": {
+    "valor": 842.6,
+    "cambio": -151.9,
+    "rango_cambio": [
+     -168.9,
+     -21.2
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 807.0,
+    "cambio": -148.2,
+    "rango_cambio": [
+     -219.3,
+     -40.4
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 700.9,
+    "cambio": -283.0,
+    "rango_cambio": [
+     -299.4,
+     -147.1
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_corto": {
+    "valor": 870.3,
+    "cambio": -82.4,
+    "rango_cambio": [
+     -193.5,
+     -13.6
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_medio": {
+    "valor": 784.5,
+    "cambio": -170.8,
+    "rango_cambio": [
+     -242.8,
+     -126.0
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 493.2,
+    "cambio": -483.1,
+    "rango_cambio": [
+     -512.8,
+     -380.5
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  },
+  "trigo_tx30_on": {
+   "nombre": "Trigo: días con máx. > 30 °C en oct-nov (espigazón y llenado)",
+   "historico": 4.38,
+   "ssp245_corto": {
+    "valor": 5.31,
+    "cambio": 0.8,
+    "rango_cambio": [
+     -0.94,
+     3.63
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_medio": {
+    "valor": 4.93,
+    "cambio": 1.94,
+    "rango_cambio": [
+     -0.34,
+     2.75
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp245_largo": {
+    "valor": 7.23,
+    "cambio": 4.08,
+    "rango_cambio": [
+     0.24,
+     5.59
+    ],
+    "modelos_de_acuerdo": "4/5"
+   },
+   "ssp585_corto": {
+    "valor": 5.9,
+    "cambio": 1.35,
+    "rango_cambio": [
+     0.61,
+     2.96
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_medio": {
+    "valor": 7.68,
+    "cambio": 3.23,
+    "rango_cambio": [
+     0.49,
+     5.45
+    ],
+    "modelos_de_acuerdo": "5/5"
+   },
+   "ssp585_largo": {
+    "valor": 12.3,
+    "cambio": 7.58,
+    "rango_cambio": [
+     6.49,
+     11.7
+    ],
+    "modelos_de_acuerdo": "5/5"
+   }
+  }
+ },
+ "spei": {
+  "metodo": "SPEI con P − ETP (Hargreaves) mensual, logística generalizada por L-momentos, calibrado en 1995-2014 de cada modelo con los 20 años continuos.",
+  "nota": "En el período histórico, la frecuencia de SPEI ≤ −1 vale cerca de 16 % por construcción. Los futuros usan los 20 años de cada horizonte."
+ },
+ "definiciones": {
+  "anomalias": "Cambio respecto de 1995-2014 con los 20 años continuos de cada horizonte. Estaciones: verano dic-feb (diciembre del año anterior), otoño mar-may, invierno jun-ago, primavera sep-nov. Lluvia en mm por estación o año; cambio_pct es el cambio relativo de cada modelo, mediana y rango p10-p90.",
+  "heladas": "Helada: temperatura mínima del aire (2 m) menor a 0 °C. Fechas como día del año (1 = 1/1) y en 'fecha' como dd/mm, promedio de los años con helada. Período libre: días entre la última helada de un año y la primera del siguiente (máx. 365). En el abrigo meteorológico; a nivel del suelo hay más heladas.",
+  "olas_calor": "Al menos 3 días seguidos en que la máxima y la mínima superan su percentil 90 del día (ventana de 15 días, 1995-2014, de cada modelo), entre octubre y marzo (criterio tipo SMN). El percentil 90 de la máxima en enero vale unos 35 °C en este departamento. Por temporada oct-mar.",
+  "frio": "Temperatura horaria estimada con Tmáx y Tmín diarias (medio coseno: mínima a las 6 h, máxima a las 15 h, y bajada hasta la mínima del día siguiente). Horas de frío: horas con T < 7,2 °C entre el 1/5 y el 31/8 (también 0-7,2 °C). Unidades de frío Utah modificado (Richardson et al. 1974; las sumas diarias negativas se llevan a 0). Es temperatura del aire en abrigo; en bajos y valles fríos puede haber más.",
+  "grados_dia": "Grados-día = suma diaria de max(0, Tmedia − base), con Tmedia = (Tmáx + Tmín)/2. Base 10 °C para maíz, soja y la mayoría de las plagas; base 5 °C para trigo y otros cultivos de invierno. sep-abr es la temporada que termina en abril del año indicado. gdd10 (años impares, v0.1) sigue en el archivo; gd10_anual usa los 20 años continuos.",
+  "correccion_estaciones": "Tmáx y Tmín diarias de NEX corregidas con 20 estaciones convencionales INTA (SIGA, 1995-2014) de Buenos Aires, Santa Fe, Entre Ríos, La Pampa y Córdoba: corrimiento mensual por modelo (media de la estación − media NEX), interpolado entre estaciones por distancia inversa. A diferencia de Córdoba v0.5 (una sola corrección regional, mediana de 6 estaciones), acá la corrección varía en el espacio (en validación cruzada dio un poco menos de error que la mediana regional). Se aplica igual a todos los períodos, así que los cambios futuros casi no se mueven. Afecta días > 35 °C, Tx máx., heladas, fechas de helada, período libre, horas y unidades de frío, grados-día, días > 30 °C en oct-nov y temperaturas medias. No afecta ITH, olas de calor, SPEI ni balance hídrico (calculados con NEX sin corregir). El oeste de La Pampa no tiene estaciones INTA cerca: ahí la corrección es, sobre todo, la de Anguil y Bordenave.",
+  "trigo": "Días con temperatura máxima > 30 °C entre el 1/10 y el 30/11 (espigazón, antesis y llenado del trigo en la región pampeana). Con Tmáx corregida por estaciones.",
+  "clases": "Quintiles del puntaje de cada amenaza sobre los 193 departamentos de Buenos Aires, Santa Fe, Entre Ríos y La Pampa más los 26 de Córdoba (recalculados con este mismo método) y los 7 períodos juntos."
+ }
+}
